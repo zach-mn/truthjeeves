@@ -22,23 +22,27 @@
   <!-- gold buttons -->
   <circle cx="62" cy="190" r="4" fill="#c9a13b"/><circle cx="64" cy="215" r="4" fill="#c9a13b"/>
   <circle cx="128" cy="190" r="4" fill="#c9a13b"/><circle cx="126" cy="215" r="4" fill="#c9a13b"/>
-  <!-- towel over arm -->
-  <path d="M150 168 L172 172 L166 230 L148 224 Z" fill="#fffaea" stroke="#d8cfa8"/>
-  <!-- neck + head -->
-  <rect x="83" y="104" width="24" height="22" fill="#e8975a"/>
-  <ellipse cx="95" cy="76" rx="38" ry="42" fill="url(#skin)"/>
+  <!-- neck + head (wide, jowly face) -->
+  <rect x="78" y="104" width="34" height="22" fill="#e8975a"/>
+  <path d="M95 32 C126 32 143 52 144 80 C145 103 133 121 95 123 C57 121 45 103 46 80 C47 52 64 32 95 32 Z" fill="url(#skin)"/>
+  <!-- cheeks + double chin -->
+  <ellipse cx="66" cy="94" rx="11" ry="8" fill="#f08a6a" opacity=".35"/>
+  <ellipse cx="124" cy="94" rx="11" ry="8" fill="#f08a6a" opacity=".35"/>
+  <path d="M79 117 Q95 125 111 117" stroke="#d9824a" stroke-width="2" fill="none" stroke-linecap="round"/>
   <!-- eyes: pale goggle area, squint -->
-  <ellipse cx="79" cy="74" rx="10" ry="6" fill="#f9d2a6"/>
-  <ellipse cx="111" cy="74" rx="10" ry="6" fill="#f9d2a6"/>
-  <path d="M73 75 Q79 71 85 75" stroke="#3a2a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <path d="M105 75 Q111 71 117 75" stroke="#3a2a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
-  <path d="M70 64 L87 66" stroke="#e8c27a" stroke-width="4" stroke-linecap="round"/>
-  <path d="M103 66 L120 64" stroke="#e8c27a" stroke-width="4" stroke-linecap="round"/>
+  <ellipse cx="76" cy="74" rx="11" ry="6.5" fill="#f9d2a6"/>
+  <ellipse cx="114" cy="74" rx="11" ry="6.5" fill="#f9d2a6"/>
+  <path d="M70 75 Q76 71 82 75" stroke="#3a2a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M108 75 Q114 71 120 75" stroke="#3a2a1a" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <path d="M66 64 L84 66" stroke="#e8c27a" stroke-width="4" stroke-linecap="round"/>
+  <path d="M106 66 L124 64" stroke="#e8c27a" stroke-width="4" stroke-linecap="round"/>
   <!-- nose + pursed mouth -->
-  <path d="M95 78 Q91 90 96 92" stroke="#c97a45" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-  <ellipse cx="95" cy="102" rx="7" ry="5" fill="#b8564a"/>
-  <ellipse cx="95" cy="102" rx="3" ry="2" fill="#6e2a24"/>
-  <!-- the swoop -->
-  <path d="M56 70 Q50 30 92 26 Q140 22 140 58 Q136 46 118 44 Q132 52 128 62 Q112 44 78 50 Q62 54 60 72 Z" fill="url(#hair)"/>
-  <path d="M60 58 Q90 32 140 40" stroke="#fff6c8" stroke-width="3" fill="none" opacity=".8"/>
+  <path d="M95 78 Q90 91 97 93" stroke="#c97a45" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <ellipse cx="95" cy="103" rx="7.5" ry="5" fill="#b8564a"/>
+  <ellipse cx="95" cy="103" rx="3" ry="2" fill="#6e2a24"/>
+  <!-- the swoop (stretched to fit the wider head) -->
+  <g transform="translate(95 0) scale(1.2 1) translate(-95 0)">
+    <path d="M56 70 Q50 30 92 26 Q140 22 140 58 Q136 46 118 44 Q132 52 128 62 Q112 44 78 50 Q62 54 60 72 Z" fill="url(#hair)"/>
+    <path d="M60 58 Q90 32 140 40" stroke="#fff6c8" stroke-width="3" fill="none" opacity=".8"/>
+  </g>
 </svg>
