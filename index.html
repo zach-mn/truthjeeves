@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TruthJeeves — Have a Question? The Answers Are Tremendous.</title>
+<meta name="description" content="TruthJeeves: ask any question, get the most tremendous answer. A parody. Not affiliated with Donald Trump or Ask Jeeves.">
+<meta property="og:title" content="TruthJeeves — The Answers Are Tremendous">
+<meta property="og:description" content="Ask any question. Get the best answer. Maybe ever. (Parody.)">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://truthjeeves.com/">
+<link rel="icon" href="img/butler.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="tj-top"></div>
+
+<!-- ================= HOME ================= -->
+<main id="home" class="page">
+  <div class="home-hero">
+    <img class="mascot mascot-big" src="img/butler.svg" alt="TruthJeeves, the butler" width="190" height="260">
+    <div class="home-main">
+      <h1 class="logo"><a href="./">Truth<span>Jeeves</span></a></h1>
+      <p class="tagline">The Most Tremendous Question-Answering Service on the World Wide Web.</p>
+
+      <form class="ask-form" id="ask-home" autocomplete="off">
+        <label for="q-home"><b>Have a Question?</b> Just type it in and click <b>Ask!</b> <i>(Many people are asking.)</i></label>
+        <div class="ask-row">
+          <input id="q-home" name="q" type="text" maxlength="200" placeholder="e.g. Should I text my ex?" required>
+          <button type="submit" class="btn-ask">Ask!</button>
+        </div>
+      </form>
+
+      <div class="examples">
+        <b>Try these:</b>
+        <ul id="examples"></ul>
+      </div>
+    </div>
+  </div>
+
+  <section class="keyhole" id="keyhole">
+    <h2><span class="keyhole-icon" aria-hidden="true"></span> Peek Through the Golden Keyhole</h2>
+    <p class="small">See what other people are asking TruthJeeves right now. Very smart people. The best people.</p>
+    <ul id="keyhole-list" aria-live="polite"></ul>
+  </section>
+</main>
+
+<!-- ================= RESULTS ================= -->
+<main id="results" class="page" hidden>
+  <div class="results-bar">
+    <a class="logo logo-small" href="./">Truth<span>Jeeves</span></a>
+    <form class="ask-form ask-inline" id="ask-results" autocomplete="off">
+      <input id="q-results" name="q" type="text" maxlength="200" aria-label="Ask another question" required>
+      <button type="submit" class="btn-ask">Ask!</button>
+    </form>
+  </div>
+
+  <p class="did-you-mean">Did you mean: <a href="#" id="dym"></a>?</p>
+
+  <div class="results-cols">
+    <div class="results-main">
+      <p class="you-asked">You asked: <b id="asked"></b></p>
+
+      <article class="answer-box">
+        <header class="answer-head">
+          <img class="mascot mascot-small" src="img/butler.svg" alt="" width="70" height="96">
+          <div>
+            <h2>TruthJeeves's Answer</h2>
+            <p class="rating" id="rating"></p>
+          </div>
+        </header>
+        <div class="answer-text" id="answer-text"></div>
+        <div class="share-row">
+          <button type="button" class="btn" id="btn-card">&#128247; Make a Share Card</button>
+          <button type="button" class="btn" id="btn-copy">&#128279; Copy Link</button>
+          <a class="btn" id="btn-x" target="_blank" rel="noopener">Post on X</a>
+          <a class="btn" id="btn-fb" target="_blank" rel="noopener">Share on Facebook</a>
+        </div>
+        <p class="parody-note">Parody. Not real quotes. Not affiliated with Donald Trump. Not even a little.</p>
+      </article>
+
+      <section class="knows">
+        <h3>TruthJeeves also knows the answers to these questions:</h3>
+        <div id="knows-list"></div>
+      </section>
+
+      <section class="also-asked">
+        <h3>People also asked:</h3>
+        <ul id="also-list"></ul>
+      </section>
+    </div>
+
+    <aside class="sponsors">
+      <h3>Sponsored Links</h3>
+      <div id="sponsor-list"></div>
+      <p class="tiny">Sponsors are fake. Like the news. (Also fake: these links.)</p>
+    </aside>
+  </div>
+</main>
+
+<!-- Dial-up "connecting" overlay -->
+<div class="connecting" id="connecting" hidden>
+  <div class="connecting-box" role="status">
+    <p class="connecting-title">Connecting to TruthJeeves&hellip;</p>
+    <p class="small" id="connecting-msg">Dialing 1-800-TREMENDOUS</p>
+    <div class="progress"><div class="progress-fill" id="progress-fill"></div></div>
+    <p class="tiny">Connected at 28.8 kbps. The fastest speed. Maybe ever.</p>
+  </div>
+</div>
+
+<!-- Share card modal -->
+<div class="modal" id="card-modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="card-title">
+    <button type="button" class="modal-close" id="card-close" aria-label="Close">&times;</button>
+    <h3 id="card-title">Your Share Card</h3>
+    <canvas id="card-canvas" width="1200" height="630"></canvas>
+    <div class="share-row">
+      <button type="button" class="btn" id="card-download">&#11015; Download</button>
+      <button type="button" class="btn" id="card-share" hidden>Share&hellip;</button>
+    </div>
+  </div>
+</div>
+
+<div id="tj-bottom"></div>
+
+<script src="js/config.js"></script>
+<script src="js/phrases.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/log.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/card.js"></script>
+<script src="js/common.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

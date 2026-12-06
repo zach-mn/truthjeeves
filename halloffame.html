@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hall of Fame — TruthJeeves</title>
+<link rel="icon" href="img/butler.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="tj-top"></div>
+<main class="page">
+  <a class="logo logo-small" href="./">Truth<span>Jeeves</span></a>
+  <h1 class="page-title">The Hall of Fame</h1>
+  <p class="small">The greatest questions ever asked. Hand-picked by a very stable genius. Many people say these are the best answers in history.</p>
+  <div id="hof"></div>
+</main>
+<div id="tj-bottom"></div>
+<script src="js/config.js"></script>
+<script src="js/phrases.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/log.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/hall-of-fame.js"></script>
+<script src="js/common.js"></script>
+<script>
+(function () {
+  var wrap = document.getElementById("hof");
+  (window.TJ_HALL_OF_FAME || []).forEach(function (item, i) {
+    var a = TJ.answer(item.q);
+    var box = document.createElement("article");
+    box.className = "hof-item";
+    var h = document.createElement("h2");
+    var link = document.createElement("a");
+    link.href = "./?q=" + encodeURIComponent(item.q);
+    link.textContent = "#" + (i + 1) + ": " + item.q;
+    h.appendChild(link);
+    box.appendChild(h);
+    var r = document.createElement("div");
+    r.className = "rating"; r.textContent = a.rating;
+    box.appendChild(r);
+    a.paragraphs.forEach(function (p) {
+      var el = document.createElement("p"); el.textContent = p; box.appendChild(el);
+    });
+    if (item.note) {
+      var n = document.createElement("div"); n.className = "tiny"; n.textContent = item.note; box.appendChild(n);
+    }
+    wrap.appendChild(box);
+  });
+})();
+</script>
+</body>
+</html>
