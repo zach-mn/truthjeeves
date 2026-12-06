@@ -172,6 +172,11 @@
 
     var paragraphs = [p1, p2, p3].map(function (p) { return maybeShout(p.map(F).join(" "), rng); });
 
+    // A hand-written answer beats the generated one when the question matches.
+    var LIB = root.TJ_LIB;
+    var hit = LIB && LIB.match(question);
+    if (hit) paragraphs = hit.entry.a.split(/\n\s*\n/);
+
     return {
       question: String(question || "").trim(),
       paragraphs: paragraphs,
@@ -182,6 +187,9 @@
       nickname: v.N,
       didYouMean: F(rng.pick(P.didYouMean)).replace(/\?(?=.)/, ""),
       rating: rng.pick(P.ratings),
+      source: hit ? "library" : "generated",
+      match: hit ? hit.entry.id : "",
+      matchScore: hit ? Math.round(hit.score * 100) / 100 : 0,
       rng: rng, // for picking sidebar extras consistently
     };
   }

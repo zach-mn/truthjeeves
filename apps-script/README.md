@@ -25,6 +25,7 @@ A **Log** tab is created the first time a question arrives.
 | q       | the question |
 | source  | where the question came from: `home`, `results`, `template`, `example`, `keyhole`, `alsoasked`, `didyoumean` |
 | type / topic / keyword | what the engine made of the question |
+| match   | id of the hand-written answer used, or `generated` (no match: these are the questions worth writing answers for) |
 | vid     | random anonymous visitor id (stored in the visitor's browser) |
 | ref     | the site the visitor came from (domain only) |
 

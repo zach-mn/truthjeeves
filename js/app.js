@@ -12,6 +12,8 @@
     if (text != null) e.textContent = text;
     return e;
   }
+  // Suggested questions: the hand-written ones get the best answers.
+  function libraryQuestions() { return window.TJ_LIB ? TJ_LIB.entries().map(function (e) { return e.q; }) : P.peopleAlsoAsked; }
   function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
 
   // A link that asks a question (with the full dial-up experience) when clicked.
@@ -32,7 +34,7 @@
     if (!q || busy) return;
     busy = true;
     var a = TJ.answer(q);
-    window.tjLog("ask", { q: q, source: source, type: a.type, topic: a.topic, keyword: a.keyword });
+    window.tjLog("ask", { q: q, source: source, type: a.type, topic: a.topic, keyword: a.keyword, match: a.match || "generated" });
 
     var dur = Math.max(window.tjSound.dialup(), 1400);
     var overlay = $("connecting"), fill = $("progress-fill"), msg = $("connecting-msg");
@@ -64,7 +66,7 @@
 
     var ex = $("examples");
     ex.innerHTML = "";
-    shuffle(P.peopleAlsoAsked).slice(0, 4).forEach(function (q) {
+    shuffle(libraryQuestions()).slice(0, 4).forEach(function (q) {
       var li = el("li"); li.appendChild(askLink(q, "example")); ex.appendChild(li);
     });
     startKeyhole();
@@ -73,7 +75,7 @@
   var keyholeTimer = null;
   function startKeyhole() {
     var list = $("keyhole-list");
-    var pool = shuffle(P.keyhole.concat(P.peopleAlsoAsked.map(function (s) { return s.toLowerCase().replace(/\?$/, ""); })));
+    var pool = shuffle(P.keyhole.concat(libraryQuestions().map(function (s) { return s.toLowerCase().replace(/\?$/, ""); })));
     var idx = 0;
     var add = function (animate) {
       var q = pool[idx++ % pool.length];
@@ -140,7 +142,7 @@
 
     var also = $("also-list");
     also.innerHTML = "";
-    rng.sample(P.peopleAlsoAsked.filter(function (x) { return TJ.normalize(x) !== TJ.normalize(a.question); }), 5).forEach(function (q) {
+    rng.sample(libraryQuestions().filter(function (x) { return TJ.normalize(x) !== TJ.normalize(a.question); }), 5).forEach(function (q) {
       var li = el("li"); li.appendChild(askLink(q, "alsoasked")); also.appendChild(li);
     });
 

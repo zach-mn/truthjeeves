@@ -3,7 +3,7 @@
  * them to the "Log" sheet of the spreadsheet this script is attached to.
  * Setup steps: see apps-script/README.md.
  */
-var COLUMNS = ["ts", "event", "q", "source", "type", "topic", "keyword", "vid", "page", "ref", "lang", "mobile"];
+var COLUMNS = ["ts", "event", "q", "source", "type", "topic", "keyword", "match", "vid", "page", "ref", "lang", "mobile"];
 
 function doPost(e) {
   try {
