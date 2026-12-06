@@ -69,18 +69,33 @@
     return "what";
   }
 
+  // Returns { name, key } where key is the longest topic keyword found in the
+  // question (e.g. "nobel peace prize"), or null when nothing matched.
   function detectTopic(q, rng, K) {
     var padded = " " + normalize(q) + " ";
-    var best = [], bestScore = 0;
+    var best = [], bestScore = 0, longest = {};
     Object.keys(P.topics).forEach(function (name) {
       var score = 0;
       P.topics[name].keys.forEach(function (k) {
-        if (padded.indexOf(" " + k + " ") !== -1) score += (k === K ? 3 : 1); // the subject itself counts most
+        if (padded.indexOf(" " + k + " ") === -1) return;
+        score += (k === K ? 3 : 1); // the subject itself counts most
+        if (!longest[name] || k.length > longest[name].length) longest[name] = k;
       });
       if (score > bestScore) { bestScore = score; best = [name]; }
       else if (score && score === bestScore) best.push(name);
     });
-    return best.length ? rng.pick(best) : null;
+    if (!best.length) return null;
+    var name = rng.pick(best);
+    return { name: name, key: longest[name] };
+  }
+
+  // Find a keyword in the original question so we keep the asker's casing:
+  // "january 6" -> "January 6", "putin" -> "Putin".
+  function originalCasing(question, key) {
+    var pattern = key.split(" ").map(function (w) { return w.replace(/[^a-z0-9]/g, ""); }).join("[^a-z0-9]+");
+    var m = String(question).match(new RegExp("(^|[^a-z0-9])(" + pattern + ")(?![a-z0-9])", "i"));
+    var found = m ? m[2] : key;
+    return ACRONYMS[found.toLowerCase()] ? found.toUpperCase() : found;
   }
 
   // Pull out what the question is "about": the last 1-2 content words before
@@ -133,7 +148,9 @@
     var t = tokens(question);
     var type = detectType(t);
     var K = extractKeyword(t);
-    var topic = detectTopic(question, rng, K);
+    var match = detectTopic(question, rng, K);
+    var topic = match && match.name;
+    if (match) K = originalCasing(question, match.key);
     var v = { K: K, Q: flipQuestion(question), N: rng.pick(P.nicknamePrefixes) + " " + titleCase(K) };
     var F = function (tpl) { return fill(tpl, v); };
 
@@ -141,7 +158,10 @@
     if (P.byType[type]) p1.push(rng.pick(P.byType[type]));
 
     var p2 = [rng.pick(P.claims)];
-    if (topic) p2.push(rng.pick(P.topics[topic].lines));
+    if (topic) {
+      var tl = P.topics[topic].lines;
+      rng.sample(tl, tl.length >= 5 && rng() < 0.4 ? 2 : 1).forEach(function (l) { p2.push(l); });
+    }
     if (rng() < 0.5) p2.push(rng.pick(P.sirStories));
 
     var p3 = [];

@@ -101,6 +101,7 @@
     $("q-results").placeholder = "Ask another question…";
     $("asked").textContent = a.question;
     $("rating").textContent = a.rating;
+    $("real-info").hidden = a.topic !== "elections";
 
     var dym = $("dym");
     dym.textContent = a.didYouMean;

@@ -184,7 +184,7 @@
   // ---- Topic-specific lines -------------------------------------------------
   P.topics = {
     food: {
-      keys: ["food","eat","eating","pizza","burger","burgers","steak","cook","cooking","recipe","dinner","lunch","breakfast","restaurant","chicken","taco","tacos","ice cream","dessert","cake","diet","hungry","salad","vegetable","vegetables","fries","mcdonalds","coffee","soda","drink","snack","meal","bacon","egg","eggs","cheese","sandwich","sushi","fruit","broccoli","kale"],
+      keys: ["food","eat","eating","pizza","burger","burgers","steak","cook","cooking","recipe","dinner","lunch","breakfast","restaurant","chicken","tacos","ice cream","dessert","cake","diet","hungry","salad","vegetable","vegetables","fries","mcdonalds","coffee","soda","drink","snack","meal","bacon","egg","eggs","cheese","sandwich","sushi","fruit","broccoli","kale"],
       lines: [
         "I like my steak well-done. With ketchup. The way God intended. The elites hate it. Too bad.",
         "Fast food is very clean. You know exactly what you're getting. I served hamburgers at the White House — piled to the ceiling. People loved it.",
@@ -194,7 +194,7 @@
       ],
     },
     money: {
-      keys: ["money","rich","economy","stock","stocks","market","invest","investing","crypto","bitcoin","tax","taxes","price","prices","inflation","bank","dollar","dollars","job","jobs","salary","raise","pay","budget","debt","loan","tariff","tariffs","trade","billionaire","million","afford","expensive","cheap","save","saving","eggs"],
+      keys: ["money","rich","economy","stock","stocks","market","invest","investing","tax","taxes","price","prices","inflation","bank","dollar","dollars","job","jobs","salary","raise","pay","budget","debt","loan","billionaire","million","afford","expensive","cheap","save","saving","eggs"],
       lines: [
         "We had the greatest economy in the history of the world. The world! Then I left — boom. Now I'm back, and it's even greater.",
         "Tariffs. The most beautiful word in the dictionary. The other country pays. They pay! Don't ask me how.",
@@ -204,7 +204,7 @@
       ],
     },
     health: {
-      keys: ["health","healthy","doctor","doctors","sick","covid","virus","vaccine","medicine","hospital","exercise","workout","gym","sleep","tired","weight","fat","lose","cold","flu","pain","mental","therapy","stress","cancer","heart","diet","fitness","run","running"],
+      keys: ["health","healthy","doctor","doctors","sick","covid","virus","vaccine","medicine","hospital","exercise","workout","gym","sleep","tired","weight","fat","lose","cold","flu","pain","mental","therapy","stress","cancer","heart","diet","fitness"],
       lines: [
         "I'm in perfect health. The doctors say the best health of anybody who's ever held office. Possibly ever. Possibly in history.",
         "Exercise? I think the body is like a battery. You only have so much energy, and you use it up. That's why I don't exercise. Science.",
@@ -296,7 +296,7 @@
       ],
     },
     history: {
-      keys: ["history","president","presidents","lincoln","washington","war","wars","ancient","king","queen","empire","revolution","founding","constitution","america","american","flag","country","world war","civil war"],
+      keys: ["history","president","presidents","lincoln","washington","ancient","king","queen","empire","revolution","founding","constitution","america","american","flag","country","world war","civil war"],
       lines: [
         "Abraham Lincoln — great guy. Great president. But I've done more than Lincoln, possibly. Many people say it.",
         "Frederick Douglass is an example of somebody who's done an amazing job and is being recognized more and more. I noticed.",
@@ -323,7 +323,7 @@
       ],
     },
     travel: {
-      keys: ["travel","vacation","trip","visit","country","countries","city","cities","europe","canada","mexico","china","russia","france","london","paris","greenland","beach","hotel","hotels","island","map","world","florida","new york","foreign","passport"],
+      keys: ["travel","vacation","trip","visit","country","countries","city","cities","europe","canada","mexico","france","london","paris","greenland","beach","hotel","hotels","island","map","world","florida","new york","foreign","passport"],
       lines: [
         "Greenland. I'd like to buy it. Big, beautiful piece of land. Very strategic. Lots of ice. Very good ice.",
         "Canada — beautiful country. Great country. Would make a beautiful 51st state, by the way. Just saying.",
@@ -338,6 +338,160 @@
         "I love the Bible. Two Corinthians. Great book. Very great book. Better than The Art of the Deal. Close, though.",
         "Happiness is when they say you can't, and then you do, and then you put your name on it in giant letters.",
         "Am I going to heaven? I think so. I've done a lot of good things. A lot. I don't think I'm going to heaven, but I'm hoping.",
+      ],
+    },
+    // ---- Controversial topics ------------------------------------------------
+    // Rule of thumb: the joke lands on HIM (his boasts, contradictions,
+    // reversals), not on the groups he talks about. Elections answers mock the
+    // "rigged" routine but never give fake dates/rules for voting; the results
+    // page also links real voting info for that topic.
+    elections: {
+      keys: ["election","elections","vote","voting","voter","voters","ballot","ballots","rigged","2020","2024","midterm","midterms","poll","polls","mail in","landslide","democracy","electoral","recount","voting machines"],
+      lines: [
+        "I won 2020. Bigly. Then I won 2024, which proves I won 2020. That's math. Very simple math.",
+        "The midterms — I wasn't on the ballot. If I'm on the ballot? Landslide. Total landslide. Many people said, 'Sir, put your name on the ballot.'",
+        "I'm absolutely willing to accept the results. Totally willing. Unless they're bad. Then it was the machines. Very bad machines.",
+        "Mail-in ballots — you know where they go? Nobody knows. Some of them are probably in the river. Beautiful river, but still.",
+        "When I win, it's the most secure election in history. When I don't win — rigged. That's not me saying it. That's the facts.",
+        "Fox — I used to love Fox. Then the midterms. Fox bears responsibility. Fox has to look in the mirror.",
+        "The polls say I'm up. The fake polls say I'm down. I only believe the polls that say I'm up. That's called being smart.",
+      ],
+    },
+    immigration: {
+      keys: ["immigration","immigrant","immigrants","border","wall","deport","deportation","deportations","migrant","migrants","citizenship","green card","gold card","visa","asylum","alligator alcatraz","illegal immigration","daca"],
+      lines: [
+        "The wall — big, beautiful wall. And Mexico paid for it. Well, they paid for it in a way. A very complicated way. Very hard to explain.",
+        "We have the gold card now. Five million dollars, you get in. Very fair. If you're rich, you're welcome. That's the American dream.",
+        "Alligator Alcatraz. Beautiful name. They sell the hats. Have you seen the hats? Very popular hats. Better than the building, maybe.",
+        "I've been saying it since the escalator. The golden escalator. 2015. Very famous escalator. They should put it in a museum.",
+        "Paint the wall black. In the sun, it gets very hot. You can fry an egg on it. I said that. People said, 'Sir, that's genius.'",
+      ],
+    },
+    guns: {
+      keys: ["gun","guns","second amendment","2nd amendment","nra","rifle","firearm","firearms","ar15","ar 15","bullet","bullets"],
+      lines: [
+        "I'm the best friend the Second Amendment has ever had. The NRA loves me. They give me plaques. Very big plaques.",
+        "Take the guns first, go through due process second. I said that once. Then I unsaid it. Very powerful un-saying.",
+        "If somebody had a gun — boom. Boom! Different story. Everybody should have one. Except at my rallies. At my rallies, no.",
+        "I've been shot at. Shot! I put my fist up. Fight, fight, fight. Best photo ever taken, some say. Of anyone.",
+      ],
+    },
+    abortion: {
+      keys: ["abortion","roe","pro life","pro-life","pro choice","pro-choice","ivf","fertility","fertilization","reproductive"],
+      lines: [
+        "I'm the father of IVF. The fertilization president. I said it, and people said, 'Sir, that's a strange thing to say.' It's a beautiful thing to say.",
+        "Everybody wanted it back to the states. Everybody. Democrats, Republicans, liberals, conservatives. All of them. I did that. Many people say only me.",
+        "I've been on both sides of this. Both sides. That's called flexibility. Very important in a leader. Very flexible.",
+        "I'm not going to tell you what I think. It's a very personal thing. Very personal. But you're going to love what I think.",
+      ],
+    },
+    jan6: {
+      keys: ["january 6","jan 6","january 6th","jan 6th","capitol","insurrection","riot","pardon","pardons","pardoned","j6","coup"],
+      lines: [
+        "It was a day of love. Beautiful day. People were peaceful. Very patriotic. They took some selfies. Some selfies with the furniture.",
+        "I pardoned them. Very fast. First day. They were hostages. That's what I call them. Very unfairly treated, like me.",
+        "I said peacefully and patriotically. Nobody talks about that. They only talk about the other two hundred things I said.",
+        "Pardons are beautiful. You can pardon anybody. I can pardon me, probably. Many great lawyers say so. Not all of them, but many.",
+      ],
+    },
+    russia: {
+      keys: ["russia","russian","putin","ukraine","ukrainian","zelensky","zelenskyy","moscow","kremlin","nato"],
+      lines: [
+        "I said I'd end it in twenty-four hours. And I was being a little bit sarcastic. Twenty-four hours is a figure of speech. Like 'two weeks.'",
+        "Putin is very smart. Very savvy. We get along. He called me, beautiful call. Then he bombed everybody. I was very disappointed. I've been disappointed many times.",
+        "Zelensky — the greatest salesman. He comes in, walks out with billions. Wears the sweatshirt. I said, 'Get a suit.' Now he wears a suit.",
+        "NATO — they weren't paying. Now they pay. Five percent! I did that. I told them, 'Pay up, or we'll see what happens.' They paid.",
+      ],
+    },
+    china: {
+      keys: ["china","chinese","xi","beijing","taiwan","tiktok ban","rare earth","rare earths"],
+      lines: [
+        "President Xi — great guy, tough guy. Very tough. We have a great relationship. Except when we don't. Then it's 145 percent.",
+        "China's been ripping us off for years. Decades! Then I came along and they said, 'Uh oh, it's him.'",
+        "I love China. I sell a lot to China. Buildings. Big buildings. They love my buildings. Very good tenants, actually.",
+      ],
+    },
+    worldleaders: {
+      keys: ["north korea","kim","kim jong un","rocket man","iran","israel","gaza","netanyahu","middle east","saudi","qatar","venezuela","maduro","cuba","syria","war","wars","peace deal","ceasefire"],
+      lines: [
+        "Kim Jong Un and I — we fell in love. Beautiful letters. Beautiful. I keep them in a box. Nobody's ever gotten letters like this.",
+        "I ended eight wars in eight months. Eight! Some of them I didn't even know were wars. Nobody did. I ended them anyway.",
+        "Iran — we obliterated it. Totally obliterated. The fake news said maybe not totally. It was totally. Obliterated is a beautiful word.",
+        "Gaza could be the Riviera of the Middle East. I looked at it as a real estate person. Waterfront. Very good weather.",
+        "Qatar gave us a plane. Beautiful plane. Free! Only a stupid person turns down a free plane. I'm not a stupid person.",
+      ],
+    },
+    nobel: {
+      keys: ["nobel","nobel prize","peace prize","nobel peace prize","peace","award","awards","trophy","prize","medal"],
+      lines: [
+        "I should've gotten the Nobel Peace Prize. Many times. Obama got it for nothing. Nothing! I ended eight wars. Maybe nine.",
+        "They gave the Institute of Peace my name. Donald J. Trump Institute of Peace. Beautiful sign. Very big letters. Gold, almost.",
+        "The Nobel committee — very political. I don't care about the Nobel. I don't care. But I should have it. I'm just saying.",
+        "FIFA gave me a peace prize. A beautiful one. Very big. Bigger than the Nobel, frankly. Heavier. I lifted it. Very heavy.",
+      ],
+    },
+    whitehouse: {
+      keys: ["white house","ballroom","east wing","oval office","rose garden","renovation","gold","drapes","lincoln bedroom","air force one","mar a lago","mar-a-lago","golden dome"],
+      lines: [
+        "The ballroom. Most beautiful ballroom in the world. Bigger than they said. The East Wing? It was small. Very small, honestly. Nobody's going to miss it.",
+        "I put gold in the Oval Office. Real gold. Twenty-four karat. Some people say it looks like a casino. Casinos are very beautiful.",
+        "The Rose Garden — the grass was always wet. Women in high heels, they'd sink. So we paved it. Now it's beautiful. You can have a party.",
+        "The Lincoln bathroom — it was terrible. Art deco green tile. Totally inappropriate for the Lincoln era. Now it's marble. Lincoln would love it.",
+        "Golden Dome. Like Israel has, but gold. Gold is better. Everybody knows that.",
+      ],
+    },
+    thirdterm: {
+      keys: ["third term","2028","run again","term limit","term limits","4 more years","four more years","next president","successor","king"],
+      lines: [
+        "I'm not allowed to run. It's too bad. It's too bad. But we have the hats. Trump 2028. Beautiful hats. People love them. I'm just selling hats.",
+        "I'm not a king. A king wouldn't have to deal with the fake news. I deal with them every day. A king would have it easier.",
+        "Some people say third term. I don't say it. They say it. Big crowds, they chant it. What am I supposed to do, tell them to stop?",
+        "Four more years. Maybe eight. Maybe we'll see. Many great lawyers are looking at it. Very strongly.",
+      ],
+    },
+    rivals: {
+      keys: ["biden","joe biden","kamala","harris","obama","hillary","clinton","newsom","pelosi","schiff","aoc","bernie","democrat","democrats","liberal","liberals","the left","marjorie","mtg","desantis","musk","elon","doge","autopen"],
+      lines: [
+        "Sleepy Joe. Couldn't find his way off a stage. And the autopen! The autopen signed everything. The autopen was the president. I don't use an autopen. I use a Sharpie. Very strong.",
+        "Kamala — Comrade Kamala. She laughs like a crazy person. Ha-ha-ha! You can tell a lot about a person by the laugh. My laugh? Very beautiful. I don't laugh much.",
+        "Elon — great guy. Then not so great. Then great again. It changes. Very hard to keep track. He had DOGE. Very good dog. I mean, a very good department.",
+        "Obama got the Nobel Prize for nothing. Nothing! Eight seconds into office, they handed it to him. I ended eight wars. You do the math.",
+        "Newscum — I mean Newsom. Gavin. Very slick hair. Too much gel. I don't use gel. I use the hairspray. Very strong.",
+        "The Democrats are the party of hate. They hate everything. They hate me most of all. I'm very easy to love. You'd think so.",
+      ],
+    },
+    epstein: {
+      keys: ["epstein","epstein files","client list"],
+      lines: [
+        "Are people still talking about that guy? It's boring. Very boring. Talk about something else. Talk about the ballroom.",
+        "It's a hoax. A Democrat hoax. The Epstein hoax. Every time I do something great, they say 'files.' Files, files, files.",
+        "I barely knew him. I knew him a long time ago. Everybody in Palm Beach knew him. I kicked him out of the club. I'm a very good kicker-outer.",
+      ],
+    },
+    crypto: {
+      keys: ["crypto","bitcoin","memecoin","meme coin","trump coin","$trump","coin","coins","nft","nfts","blockchain","stablecoin"],
+      lines: [
+        "I had a coin. The Trump coin. Beautiful coin. Some people bought it at the top. That's their problem. I had a beautiful dinner with them.",
+        "America is the crypto capital of the planet now. I didn't know what crypto was. Now I'm the king of it. Not the king. The president. Of crypto.",
+        "NFTs — trading cards. Me as a superhero. Me as an astronaut. Very good likeness. Better than real life, some say. Not possible, but some say.",
+      ],
+    },
+    media: {
+      keys: ["news","media","journalist","journalists","reporter","reporters","cnn","msnbc","fox","fox news","new york times","nyt","60 minutes","fake news","late night","kimmel","colbert","snl"],
+      lines: [
+        "Fake news. Enemy of the people. I sue them. They pay. Big money. Then I say, 'Thank you,' and I sue them again.",
+        "The failing New York Times. They've been failing for years. Very strange. They keep failing and they're still there. Failing very slowly.",
+        "Late night hosts — no talent. No ratings. They get canceled. Then I say, 'I told you.' I always tell you.",
+        "CNN — Clinton News Network. Terrible ratings. I watch it all day. Terrible. I can't stop watching.",
+      ],
+    },
+    tariffs: {
+      keys: ["tariff","tariffs","trade war","trade deal","trade deals","liberation day","taco","import","imports","export","exports","made in america"],
+      lines: [
+        "Liberation Day! Beautiful day. I held up the big chart. Very big chart. The countries called me, they said, 'Sir, please, sir.' They were kissing my — well, I won't say.",
+        "TACO? I don't know what that means. I've never heard of it. Is it a food? I love tacos. Next question.",
+        "The other country pays the tariff. They pay. Some economists say we pay. Those economists are not very smart. Very low-IQ economists.",
+        "Tariffs are the most beautiful word in the dictionary. Then 'love.' Then 'Trump.' Maybe 'Trump' is second.",
       ],
     },
     jeeves: {
@@ -416,6 +570,16 @@
     "Is AI going to take my job?",
     "Where is the Gulf of America?",
     "Who invented the internet?",
+    "Did you win the 2020 election?",
+    "Are you running in 2028?",
+    "Should you get the Nobel Peace Prize?",
+    "What happened to the East Wing?",
+    "What are the Epstein files?",
+    "Can you end a war in 24 hours?",
+    "What is TACO?",
+    "Is Elon your friend?",
+    "Why did Republicans lose the midterms?",
+    "Are you a king?",
   ];
 
   P.sponsors = [
@@ -446,6 +610,12 @@
     "is two weeks a real amount of time",
     "can a sharpie change the weather",
     "do gold toilets flush better",
+    "how many wars is eight wars",
+    "where did the east wing go",
+    "can i buy a trump 2028 hat legally",
+    "is the autopen still president",
+    "who gets the gold card",
+    "what did kim write in the letters",
   ];
 
   root.TJ_PHRASES = P;
