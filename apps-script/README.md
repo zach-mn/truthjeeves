@@ -21,7 +21,7 @@ A **Log** tab is created the first time a question arrives.
 | column  | meaning |
 |---------|---------|
 | ts      | time (UTC) |
-| event   | `ask`, `view_link` (someone opened a shared answer), `card`, `card_download`, `card_share`, `copy_link`, `share_x`, `share_fb` |
+| event   | `pageview` (someone loaded a page), `ask`, `view_link` (someone opened a shared answer), `card`, `card_download`, `card_share`, `copy_link`, `share_x`, `share_fb` |
 | q       | the question |
 | source  | where the question came from: `home`, `results`, `template`, `example`, `keyhole`, `alsoasked`, `didyoumean` |
 | type / topic / keyword | what the engine made of the question |

@@ -39,4 +39,7 @@
       }).catch(function () {});
     } catch (e) { /* never break the page over logging */ }
   };
+
+  // One row per page load, so the sheet counts real visits.
+  window.tjLog("pageview");
 })();
