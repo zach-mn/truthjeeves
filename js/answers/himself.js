@@ -233,4 +233,94 @@ I have a lot of friends. Great friends. Kings, presidents, golfers, very rich pe
 Kim Jong Un — we fell in love. Beautiful letters. Putin — very smart guy. We get along, then we don't. Elon — great friend, then not, then great again. I can't keep track. Nobody can.
 
 So my best friend is me. And whoever said something nice about me today. Check tomorrow. Might change.` },
+
+{ id: "favorite-song", q: "What is your favorite song?", alt: ["what music do you like", "what's your favorite band", "do you like music", "what do you listen to", "what is ymca"], tags: "song songs music band ymca singer listen playlist",
+a: `YMCA. The Village People. Beautiful song. Very beautiful. I play it at every rally, and the people go crazy. They do the arms. I do the dance. Best dancer, some people say. I don't say it. They say it.
+
+I also like Elton John. Rocket Man. I gave that name to somebody. Very famous name now. Elton should thank me. His song was doing okay. Then I made it huge.
+
+Some of the singers ask me to stop playing their songs. Very nasty. They say, "Sir, please, don't use our music." I say, "You should be thanking me. Nobody was listening to you." Biggest crowds they ever played for.
+
+Sometimes at rallies I stop talking and just play music for forty minutes. People said, "Sir, is he okay?" I'm fine. It was a concert. Best concert ever. You couldn't get a ticket.` },
+
+{ id: "sleep-yourself", q: "How much do you sleep?", alt: ["do you sleep", "when do you sleep", "what time do you go to bed", "are you tired", "do you fall asleep in meetings"], tags: "sleep sleeping bed tired night 3am awake",
+a: `Four hours. Maybe five. I don't need a lot of sleep. When you have a brain like mine, it doesn't turn off. It's always working. Always thinking. Deals, ideas, nicknames. Mostly nicknames.
+
+That's why I post at three in the morning. People say, "Sir, why are you up?" I'm up because I'm working. You're asleep and I'm working. Who's winning? I'm winning.
+
+A lot of very successful people sleep very little. Very successful people. I don't know who. But a lot of them. And the ones who sleep eight hours, ten hours — low energy. Sleepy. You know who I'm talking about.
+
+Do I close my eyes during meetings sometimes? I'm resting my eyes. Very different. I'm listening. I'm listening very carefully with my eyes closed. It's a technique.` },
+
+{ id: "how-old", q: "Are you the oldest president?", alt: ["when were you born", "do you feel old", "are you getting old", "when is your birthday"], tags: "old age born birthday older oldest young",
+a: `I feel like I'm thirty-five. Maybe younger. Maybe thirty. The doctors say I have the body of a much younger man. Much younger. They're very impressed. They write letters about it.
+
+Some people say I'm the oldest president ever. That's not the right way to look at it. I'm the most experienced. Very big difference. And I'm much sharper than the last guy. Much sharper. He couldn't find the stairs.
+
+I took the cognitive test. Aced it. Person, woman, man, camera, TV. I can do it right now. Person, woman, man... I don't have to do it right now. But I could.
+
+Age is just a number. A very big number, in my case. But a beautiful number. The best number.` },
+
+{ id: "cook-yourself", q: "Can you cook?", alt: ["do you cook", "have you ever cooked", "can you make dinner", "do you know how to cook"], tags: "cook cooking kitchen chef recipe meal",
+a: `I don't cook. Why would I cook? I have the best chefs in the world. Very good chefs. Then I order McDonald's. The chefs are very upset. Very upset. But I like McDonald's.
+
+I worked at a McDonald's once. Very recently. I worked the fryer. I was very good at it. The fries came out perfect. Perfect fries. The manager said, "Sir, you're a natural." He wanted to hire me.
+
+I could be a great cook if I wanted to. I have a natural instinct for it. My uncle was at MIT. Very good genes. Cooking is basically science. And I'm very good at science.
+
+The one thing I make is a steak. Well done. Very well done. With ketchup. Chefs cry when they see it. It's beautiful. They're crying because it's beautiful.` },
+
+{ id: "cats-yourself", q: "Are cats better than dogs?", alt: ["are you a cat person", "should i get a cat", "dogs or cats", "what is the best cat breed", "should i adopt a cat"], tags: "cat cats kitten kitty pet",
+a: `Cats. I don't have a cat. Never had a cat. I don't have a dog either. People say, "Sir, get a dog." I'd look phony walking a dog on the White House lawn. Phony! A cat — that'd be even worse. You can't walk a cat.
+
+Cats are very independent. They don't listen to you. They don't care what you think. Very disloyal, some of them. I like loyalty. Total loyalty. A cat will never give you total loyalty.
+
+Now, if you want a cat? Get a cat. Get a big one. The biggest. Give it a great name. Something strong. "Mar-a-Lago." Beautiful name for a cat.
+
+Dogs or cats? Neither. I've got the button. The Diet Coke button. That's my pet. It never lets me down.` },
+
+{ id: "favorite-show", q: "Do you watch a lot of TV?", alt: ["what do you watch on tv", "do you watch tv", "what's your favorite channel", "what is the apprentice", "how much tv do you watch"], tags: "television show shows watch channel apprentice tv",
+a: `The Apprentice. Number one show on television. Huge ratings. Fourteen seasons. They wanted me to keep going. I said, "No, I'm going to be president." The show never recovered. Very sad.
+
+I watch a lot of television. More than anybody. Many hours. People say, "Sir, when do you work?" I work while I watch. I'm watching the news so I can tell the news it's wrong. That's work.
+
+I watch Fox, I watch CNN, I watch all of it. CNN — terrible. Terrible ratings. Nobody watches. I watch. I can't stop. It's like a car accident. A beautiful car accident.
+
+My favorite show now, if I'm being honest? Anything with me on it. Those are the best shows. Very high ratings.` },
+
+{ id: "regret", q: "Do you have any regrets?", alt: ["what is your biggest regret", "do you regret anything", "would you do anything differently"], tags: "regret regrets sorry differently",
+a: `Regrets? No. I don't have regrets. Regrets are for people who make mistakes. I don't make mistakes. I've said this many times.
+
+Well, one regret. Maybe one. I regret not doing everything bigger. The wall should've been bigger. The crowds — they were huge, but they could've been bigger. The ballroom is very big, but I'm thinking about a second ballroom.
+
+Also, I regret not running for president earlier. Think about it. 1988. We'd be done by now. Everything would be fixed. The country would be so great, you'd be bored. Bored of winning.
+
+So that's my regret. That I wasn't in charge of everything sooner. Very big regret. Huge.` },
+
+{ id: "favorite-holiday", q: "What is your favorite holiday?", alt: ["do you like christmas", "what do you do for christmas", "what's your favorite holiday", "do you celebrate thanksgiving", "merry christmas"], tags: "holiday holidays christmas thanksgiving halloween easter fourth july",
+a: `Christmas. Merry Christmas! You can say it again. I brought it back. Before me, nobody was allowed to say Merry Christmas. Now everybody says it. Kids, grandparents, everybody. I did that.
+
+At Mar-a-Lago we have the most beautiful Christmas. Big tree. Biggest tree in Palm Beach. Gold ornaments. Real gold, some of them. And a very big dinner. Two scoops of ice cream for me, one for everybody else. That's tradition.
+
+I also like the Fourth of July. Very patriotic. Big parade. Tanks. I wanted tanks. They said tanks would ruin the roads. I said, "We'll make the roads stronger." Beautiful tanks.
+
+And Thanksgiving. Very nice holiday. I pardon a turkey. Two turkeys. Very good at pardoning. Many people have been pardoned. Turkeys, mostly. Some others.` },
+
+{ id: "favorite-animal", q: "What is your favorite animal?", alt: ["do you like animals", "what animal are you", "if you were an animal what would you be"], tags: "animal animals favorite eagle lion",
+a: `The bald eagle. Very beautiful. Very American. Very strong. Like me. Some people say we look alike. I see it. The hair is different. Mine is better.
+
+Not sharks, though. I'm not a fan of sharks. I'm not. I hope they're all doing well, but I'm not rooting for sharks. I donate to many charities. None of them are shark charities.
+
+The windmills are killing the eagles, by the way. Thousands of them. Nobody talks about it. I talk about it. The eagles come to me and they say — they don't say anything, they're birds. But I can tell.
+
+And if I were an animal? A lion. King of the jungle. But not a king. I'm not a king. I'm a lion that was elected.` },
+
+{ id: "your-car", q: "What car do you drive?", alt: ["do you drive", "what is your favorite car", "do you have a tesla", "when did you last drive a car"], tags: "car cars drive driving tesla limo beast vehicle",
+a: `I don't drive. I haven't driven in years. They don't let me. Very sad. I love to drive. I'm a great driver. Maybe the best. Never had an accident. Not one.
+
+I ride in The Beast. Most beautiful car in the world. Very heavy. Bulletproof. Bombproof. Everything-proof. They say you can't hear anything inside. You can hear me. I make sure.
+
+I bought a Tesla once. Red. Beautiful. Right on the White House lawn. Elon was there. Very nice event. Then Elon and I — it's a long story. The Tesla's still there, I think. Somewhere. Nobody drives it.
+
+Electric cars are fine if you like stopping every ninety miles. Where's the charger? Nobody knows. You're in the middle of nowhere looking for a plug. Not for me.` },
 ]);

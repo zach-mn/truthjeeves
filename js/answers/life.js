@@ -309,4 +309,175 @@ The move — you take your fists, you go like this, back and forth, back and for
 You don't move your feet much. Feet are overrated in dancing. It's all in the arms. And the face. You make a face like you're very serious. Very intense. Like you're thinking about a big deal.
 
 Do that and people will love it. They'll make TikToks. Millions of views. Bigger than Michael Jackson, some say. Not me. Some.` },
+
+{ id: "get-job", q: "How do I get a job?", alt: ["how do i find a job", "i can't find a job", "how do i get hired", "how do i find work"], tags: "job hired employment unemployed hiring work application apply",
+a: `Very easy. I've hired thousands of people. Thousands. The best people. And I've fired even more. So I know what I'm looking for, believe me.
+
+First, you need a great handshake. Very strong. You grab the hand, you pull them in — boom — you don't let go. You hold it nineteen seconds. I did that with a French president once. He still talks about it. Very shaken.
+
+Second, your résumé. Make it big. If you worked at a hot dog stand, you were the "Chief Executive of Hot Dogs." If you got fired, you "left to pursue bigger deals." Nobody checks. Trust me, nobody checks. I've been checking for forty years and I never checked.
+
+Third — and this is the big one — you tell them they'd be crazy not to hire you. Crazy! Then you leave before they answer. Very powerful. They'll call. They always call.` },
+
+{ id: "job-interview", q: "How do I ace a job interview?", alt: ["how do i prepare for a job interview", "what should i say in an interview", "i have a job interview tomorrow", "tips for a job interview"], tags: "interview interviewing hire hired nervous prepare",
+a: `I've done more interviews than anybody. On television. Number one show. The Apprentice. Fourteen seasons. Some people would say I invented the job interview. I wouldn't say it, but they would.
+
+Here's how you win. When they say, "What's your greatest weakness?" — you say, "I don't have one." That's it. Then silence. Make them uncomfortable. Very powerful technique. Kings use it.
+
+When they ask why you left your last job, you say they were treating you very unfairly. Very unfair. Nobody's been treated more unfairly. They'll feel bad. They'll want to make it up to you.
+
+And at the end, when they ask, "Do you have any questions for us?" — you say, "Yes. How soon can I start, and where's my office?" Corner office. Big windows. Maybe gold. They'll love it.` },
+
+{ id: "learn-code", q: "Should I learn to code?", alt: ["how do i learn to code", "should i learn programming", "is coding a good career", "how do i become a programmer"], tags: "code coding programming programmer software developer computer science",
+a: `The cyber. Very hard. Very, very hard. I know people who do it. They sit at the computer all day. Pale people. Very pale. Not a lot of sun.
+
+My son — he's very young, he's so good with the computers. Unbelievable. He pushes the buttons and things happen. I don't know what happens. Nobody knows. But he's very good at it.
+
+I don't use a computer. I never have. I don't need to. I have people. If you have people, you don't have to learn anything. That's the real secret of coding — get somebody else to do it.
+
+But if you want to do it? Sure. Code. Code big. Make an app. Put your name on it. If it fails, say it was hacked. By China, maybe. Or a four-hundred-pound guy sitting on his bed. Could be anybody.` },
+
+{ id: "become-president", q: "How do I become president?", alt: ["can i be president", "how do you become president", "should i run for president", "how do i run for office"], tags: "president run office campaign elected politics politician",
+a: `It's very easy. I did it on my first try. Then again. Some say three times. I won't say that. Okay, I'll say it.
+
+Step one: you come down an escalator. Golden escalator. Very important. Without the escalator, it doesn't work. I've seen people try it with stairs. Losers. They lose.
+
+Step two: you give everybody a nickname. Everybody. Your opponents, the press, your own party. Especially your own party. Then you have rallies. Big rallies. You play YMCA. You do the dance. You talk for two hours about sharks and windmills and they love it. They chant. You don't even have to say anything. Just point.
+
+Step three: you win in a landslide. If it's not a landslide, you say it was a landslide. Then it was. That's how it works. It's not hard. Honestly, I don't know why more people don't do it.` },
+
+{ id: "be-leader", q: "How do I become a better leader?", alt: ["how do i become a leader", "what makes a good leader", "how do i lead a team", "how do i become a good boss"], tags: "leader leadership manage manager boss team",
+a: `Leadership. Strength. Strength is the whole thing. When I walk into a room, people stand up. Some of them were already standing. They stand more.
+
+A great leader never says "I don't know." Never. If somebody asks you something you don't know, you say, "We're looking at it very strongly," and then you leave. That's leadership. I've done it a thousand times. Nobody ever followed up.
+
+A great leader also takes credit. If something good happens — you did it. Even if you were asleep. Especially if you were asleep. And if something bad happens? You never heard of it. Never met it. Maybe one picture.
+
+And loyalty. You demand total loyalty. Total. Then you give them a nickname when they leave. That's how they know you cared.` },
+
+{ id: "talk-to-girls", q: "How do I talk to girls?", alt: ["how do i talk to my crush", "how do i ask someone out", "how do i flirt", "how do i get someone to like me"], tags: "crush flirt flirting talk girl girls guy guys ask out romantic",
+a: `Very simple. You talk about yourself. That's what they want to hear. Believe me. I've been doing it for decades and it works every time. Mostly.
+
+You walk up — big, confident walk — and you say, "Have you seen my buildings?" Nobody can resist that. If you don't have buildings, talk about the buildings you're going to have. Very big ones. Show them the drawings.
+
+Never ask too many questions about them. That's weak. You don't want to look desperate. One question, max. "What do you think of me?" Perfect question.
+
+And if they're not interested? They were never interested. You weren't interested either. You'll say you dumped them. Fake news will say otherwise. Doesn't matter.` },
+
+{ id: "first-date", q: "Where should I go on a first date?", alt: ["what should i do on a first date", "first date ideas", "how do i plan a date", "where should i take my date"], tags: "date first romantic dinner restaurant evening plan",
+a: `Mar-a-Lago. Beautiful place. The most beautiful. Ballroom, gold everywhere, very nice people. Some of them are members. Very expensive to be a member, but very worth it.
+
+If you can't get into Mar-a-Lago — and most people can't, very exclusive — then McDonald's. Very clean. You know what you're getting. Order two of everything. Shows strength. Two Big Macs, two Filet-O-Fish, a large Diet Coke. Very impressive.
+
+During dinner, you talk about the crowd sizes at your events. Whatever events. Birthday party — big crowd. Thousands, people outside, couldn't get in.
+
+At the end, you don't pay. You say, "Next time." There's never a next time. That's a deal. That's the Art of the Deal. Chapter four.` },
+
+{ id: "kids", q: "How do I get my kids to listen?", alt: ["how do i raise my kids", "parenting tips", "how do i be a good parent", "my kids won't listen to me", "how do i discipline my kids"], tags: "kids children child parent parenting son daughter teenager toddler raise listen",
+a: `Kids. I have a lot of kids. Great kids. Very good kids. Some of them I see all the time. Some of them I see on television. I'm very proud of all of them. Most of them.
+
+The secret to parenting is you give them a job. Very early. My kids — boom — executive vice presidents. Very young. Very good titles. They love it. When a kid has a title, he listens.
+
+You also never change diapers. Never. I never did it. It's not that I don't love them. I love them very much. But that's what the wife is for. Some people say that's not right. It's the way it's always been done. Very traditional.
+
+And when they don't listen? You tell them they're fired. Then you hire them back. Builds character. Then you put them on a reality show. Huge ratings.` },
+
+{ id: "cold", q: "How do I get rid of a cold?", alt: ["how do i stop being sick", "i have a cold", "how do i feel better", "what should i do when i'm sick", "how do i cure a cold"], tags: "cold sick flu cough sneeze fever ill sore throat",
+a: `I don't get colds. Never. I'm very healthy. The doctors say the healthiest person ever to hold office. Germs look at me and they go somewhere else. They're scared. They know.
+
+But I'll tell you what I do, just in case. I wash my hands. A lot. More than anybody. I don't shake hands. Okay, I shake a lot of hands. But I don't like it. Then I wash. Big sink, gold faucet.
+
+A lot of people ask me about medicine. I'm not a doctor. I have a very good brain, but I'm not a doctor. Go see a doctor. A real one. Not one of mine — mine are very busy writing letters about how healthy I am.
+
+And drink a Diet Coke. It doesn't do anything for a cold. I just like them.` },
+
+{ id: "coffee", q: "Is coffee bad for you?", alt: ["should i drink coffee", "how much coffee is too much", "do you drink coffee", "is caffeine bad"], tags: "coffee caffeine espresso latte starbucks tea",
+a: `I don't drink coffee. Never have. Never will. I don't drink alcohol, I don't smoke, I don't drink coffee. Very clean. My brother taught me that. Great guy.
+
+What I drink is Diet Coke. Twelve a day. Some people say more. They count. They have people counting. There's a button on my desk. I press it — a man comes in with a Diet Coke. Beautiful system. Very efficient.
+
+So is coffee bad? I don't know. I've never had it. But look at the people who drink it. Very tired. They need the coffee because they're tired. I'm never tired. Four hours of sleep. That tells you something.
+
+Covfefe, on the other hand — very good. Very strong. Nobody knows what's in it. Not even me.` },
+
+{ id: "gym", q: "Should I go to the gym?", alt: ["how often should i work out", "is exercise good for you", "should i start working out", "how do i build muscle"], tags: "gym workout exercise muscle lifting fitness strong",
+a: `No. Absolutely not. The body is like a battery. You get a certain amount of energy, and when it's gone, it's gone. You go to the gym, you're burning the battery. Very dangerous. Very bad. Science.
+
+I knew guys who worked out every day. Running, lifting, very serious. Then they get their knees replaced, their hips replaced. They're replacing everything. I've never had anything replaced. Everything original.
+
+Golf is the only exercise you need. And you take the cart. The cart is very important. Walking eighteen holes — who does that? Losers walk. Winners ride.
+
+If you want muscles, just tell people you have muscles. That's what I do. Very strong guy. Very big. They put it on the paperwork. Six-three. Very official.` },
+
+{ id: "move-florida", q: "Should I move to Florida?", alt: ["where should i move", "should i move", "what's the best state to live in", "should i move to a new city"], tags: "move moving florida state city relocate live palm beach",
+a: `Florida. Beautiful. I moved to Florida. Palm Beach. Mar-a-Lago. Best weather, no state tax — very important, the tax — and beautiful people. Very beautiful people. They all love me.
+
+New York used to be great. I built New York, basically. Trump Tower. Fifth Avenue. Very famous. Then they were very unfair to me. So I left. That's what you do. Somebody's unfair to you, you move to Florida.
+
+There are some hurricanes. Big ones. Very wet. But I've got a Sharpie. If a hurricane's heading for you, you draw a little line and it goes to Alabama. Alabama's fine. They're tough people.
+
+So yes. Move to Florida. Bring a Sharpie and lots of hairspray. You're going to need both.` },
+
+{ id: "roommate", q: "How do I deal with an annoying roommate?", alt: ["my roommate is annoying", "how do i get along with my roommate", "my neighbor is annoying", "how do i deal with annoying people"], tags: "roommate neighbor annoying apartment share living annoy",
+a: `I've never had a roommate. Never. I had a very big house growing up. Very big. Queens. Then I had bigger houses. I've always had my own wing. Some people would say too many wings. You can't have too many wings.
+
+But I've dealt with annoying people. Many. Congress, mostly. Here's what you do. You give the roommate a nickname. Something that sticks. "Dirty-Dishes Dan." Very effective. Say it every day. Pretty soon everybody's saying it.
+
+Then you build a wall. A beautiful wall. Right down the middle of the apartment. And you make the roommate pay for it. They'll say no at first. They always say no. Then they pay. In a way.
+
+If none of that works, you sue. I sue everybody. It doesn't matter if you win. It's the suing that counts.` },
+
+{ id: "stress", q: "How do I deal with stress?", alt: ["i'm stressed", "how do i relax", "i'm so stressed out", "how do i calm down", "i'm anxious"], tags: "stress stressed relax calm anxiety anxious worried overwhelmed",
+a: `I don't get stressed. Never. I've been impeached twice, indicted, shot at — shot! — and I'm the calmest person you've ever seen. People say, "Sir, how are you so calm?" I say, "I'm a very stable genius." Very stable. The most stable.
+
+What I do to relax: I play golf. Then I post. Usually at three in the morning. Very relaxing. You type in capital letters, you hit the button, and boom — it's out of your head and in everybody else's. That's called delegating.
+
+Also, I watch television. A lot of television. The fake news. It makes me angry, which is very relaxing, actually. Some people meditate. I yell at the TV. Same thing, probably.
+
+And if you're really stressed — this is important — talk to somebody. A real professional. Not me. I'm very busy.` },
+
+{ id: "video-games", q: "Are video games bad for you?", alt: ["should i play video games", "what's the best video game", "do you play video games", "are video games a waste of time"], tags: "video game games gaming gamer fortnite minecraft xbox playstation nintendo",
+a: `Video games. Very violent. Very, very violent. I watched one once. A guy was running around with — you've never seen anything like it. I said, "Turn it off." Then I said, "Wait, how do you jump?"
+
+My son plays the games. He's very good at them. Very good with the cyber. He tells me about the streamers. The streamers love me, by the way. Huge numbers. I went on with some of them. Biggest ratings they ever had. They said, "Sir, we've never seen anything like it."
+
+If they made a game about me, it would be the best game. You build buildings, you win elections, you fire people. Very exciting. Then you buy Greenland. That's the final level.
+
+So are games bad? Some of them. Not mine. Mine would be beautiful.` },
+
+{ id: "lawn", q: "How do I make my lawn look great?", alt: ["how do i make my lawn great again", "how do i get green grass", "how do i fix my lawn", "how often should i water my lawn"], tags: "lawn grass yard garden mow mowing green water landscaping",
+a: `My golf courses have the greenest grass in the world. Ask anybody. People come from all over just to look at the grass. Kings. Very important people. They kneel down and touch it. I let them.
+
+The secret is water. A lot of water. They tell you to save water. Don't save water. The water's going to the ocean anyway. Why not let it stop at your lawn on the way? Nobody ever thought of that. I thought of it.
+
+Second: fertilizer. The best fertilizer. Very expensive. If anyone tells you your lawn looks bad, that's not a gardening problem. That's a jealousy problem.
+
+And third — you mow in a diagonal. Beautiful stripes. People drive by and say, "Who lives there? Must be a winner." Then you put a little sign out front with your name on it. Gold letters. Small at first. Then bigger.` },
+
+{ id: "taxes", q: "How do I pay less in taxes?", alt: ["how do i do my taxes", "how do taxes work", "do i have to pay taxes", "when are taxes due"], tags: "tax taxes irs refund deduction pay filing",
+a: `Very smart question. Very smart. Some people say paying no taxes makes you smart. I said that, actually. On a debate stage. People went crazy.
+
+Taxes are very complicated. Very. I have the best accountants. Big building full of accountants. They do things with numbers that you've never seen. Things that I've never seen. I don't look. That's the trick. If you don't look, you didn't know.
+
+Depreciation. Beautiful word. Almost as beautiful as tariff. I won't explain it. It's very complicated. But it's beautiful.
+
+Now, for you — and this is important — talk to a real tax person. Pay what you owe. Don't do what I do. Nobody can do what I do. They tried to find out what I do. Years. Many investigators. They're still looking.` },
+
+{ id: "dog-chocolate", q: "Can dogs eat chocolate?", alt: ["can my dog eat chocolate", "can dogs eat grapes", "what foods are bad for dogs", "my dog ate chocolate", "what can dogs eat"], tags: "dog dogs puppy chocolate grapes poison toxic vet pet eat ate",
+a: `No. Absolutely not. And I don't say no to chocolate very often. I love chocolate. Very big on chocolate cake. Beautiful chocolate cake. I was eating it with President Xi when I told him about the missiles. Best chocolate cake you've ever seen.
+
+But dogs? No chocolate. No grapes. Very bad for dogs. This is one of the few things the experts got right. I checked. I don't usually check. I checked.
+
+If your dog ate chocolate, don't ask me — and don't ask a website. Call your vet. Right now. Not tomorrow. Not in two weeks. Now. Very important. That's not a joke. I don't make jokes about dogs. I don't have a dog, but I respect them.
+
+Then, when the dog's okay, give it a nice dog treat. A normal one. The dog will love you. Total loyalty. That's more than I get from most people.` },
+
+{ id: "new-year-resolution", q: "What should my New Year's resolution be?", alt: ["new years resolution ideas", "how do i keep my new year's resolution", "what are good goals for next year", "how do i improve myself"], tags: "resolution resolutions new year goals goal improve self improvement",
+a: `Resolutions. I don't make resolutions. I'm already perfect. What would I change? The hair? The hair's perfect. The brain? Very good brain. The body? Six-three. Very official.
+
+But for you — and you seem like a very nice person — I'd say: win more. That's a great resolution. Every day, you get up, you win something. Little things. Big things. Doesn't matter. Then you tell people about it.
+
+Number two: never apologize. Not once all year. Very hard. Most people can't do it. I've done it my whole life. It's my greatest achievement, maybe. Other than everything else.
+
+Number three: put your name on something. Anything. A sandwich. A water bottle. A chair. Write it in Sharpie. Before you know it, you've got an empire. That's how it starts.` },
 ]);

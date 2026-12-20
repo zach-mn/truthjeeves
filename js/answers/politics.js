@@ -289,4 +289,85 @@ Groceries — that word, "groceries." It's an old-fashioned word, but it's a bea
 Affordability is a hoax, I said. A Democrat con job. Then I said we have a big affordability plan. Both things are true. That's called being flexible.
 
 The economy is the greatest economy in history. Best ever. If you don't feel it, you will. Two weeks. Believe me.` },
+
+{ id: "gas-prices", q: "Why are gas prices so high?", alt: ["why is gas so expensive", "when will gas prices go down", "how much is gas", "what does drill baby drill mean"], tags: "gas gasoline price prices oil drill expensive cost pump",
+a: `Gas prices are down. Way down. Lowest in years. Some places, very low. I saw a sign — a beautiful sign — very low number. I don't remember the town. Very nice town.
+
+If your gas is high, that's a local problem. That's your governor. Probably a Democrat. Check. It's usually a Democrat.
+
+Drill, baby, drill. Liquid gold. We have more liquid gold under our feet than any country in the world. Saudi Arabia calls me. They say, "Sir, please, not so much drilling." I say, "Too bad."
+
+And when the prices go down, that was me. When they go up — that was the last guy, or the oil companies, or the wind. Mostly the wind. Very bad, the wind.` },
+
+{ id: "healthcare", q: "What is your healthcare plan?", alt: ["do you have a healthcare plan", "what will replace obamacare", "how will you fix healthcare", "what is the concept of a plan"], tags: "healthcare health care obamacare insurance plan concept aca",
+a: `I have concepts of a plan. Beautiful concepts. Some of the best concepts anybody's ever seen. When people see the concepts, they're going to be amazed.
+
+Nobody knew healthcare could be so complicated. Nobody. I said that in 2017. People laughed. Then they found out — it's very complicated.
+
+The plan is coming in two weeks. It's been coming in two weeks for about ten years. That's how good it is. You don't rush a plan like this. You let it marinate. Like a steak. A well-done steak.
+
+It's going to be cheaper, better, and you'll keep your doctor. Unless your doctor's bad. Then you get a new doctor. A great doctor. Mine. Very busy, but great.` },
+
+{ id: "impeachment", q: "Why were you impeached?", alt: ["how many times were you impeached", "were you impeached", "what is impeachment", "what was the perfect phone call"], tags: "impeach impeached impeachment ukraine phone call perfect",
+a: `Twice. Twice! More than anybody. Nobody's been impeached more than me. Some people would say that's bad. I say it shows how much they're scared of me. You don't impeach a loser.
+
+The first time, it was over a phone call. A perfect phone call. Perfect! I said, "Read the transcript." Nobody read the transcript. If they read the transcript, they'd see it was beautiful. A beautiful call. One of the best calls ever made.
+
+The second time — they said something about a speech. I gave a great speech. Very long. Very patriotic. I said "peacefully." Nobody remembers that part.
+
+Both times, I was acquitted. Totally acquitted. Total exoneration, I call it. Witch hunt. The greatest witch hunt in history. They even put it in the history books. With my name. Twice.` },
+
+{ id: "mugshot", q: "What about your mugshot?", alt: ["why did you get a mugshot", "were you arrested", "why is your mugshot famous", "can i buy a mugshot shirt"], tags: "mugshot arrest arrested indictment indicted convicted felony felon trial charges",
+a: `The mugshot. Best-selling photo in history. Bigger than the moon landing photo. Much bigger. They put it on shirts. Mugs. Very appropriate — it's a mugshot, they put it on mugs.
+
+I practiced the face. Very serious face. Very tough. Like a lion. The people saw that face and they said, "That's our guy." Fundraising went through the roof. Through the roof!
+
+Ninety-one counts, they said. Ninety-one! That's a lot of counts. I've never seen so many counts. They counted very hard. You know what that tells you? They were desperate. Very desperate.
+
+They called it a conviction. I call it a fundraiser. Best fundraiser I ever had. I'd do it again. Actually, don't tell anybody I said that.` },
+
+{ id: "supreme-court", q: "What do you think of the Supreme Court?", alt: ["who picked the supreme court", "are you immune", "do you have immunity", "is the president above the law"], tags: "supreme court justices justice immunity immune judge judges law",
+a: `I appointed three. Three! Beautiful justices. Very smart. Very handsome, some of them. I picked them from a list. A great list. Then they were very disloyal sometimes. Very disappointed. Then they were loyal again. It changes.
+
+The immunity decision — beautiful decision. Very big. They said a president has immunity for official acts. Official acts! Everything I do is official. Eating, golfing, posting. Very official.
+
+Some people say that's dangerous. It's not dangerous for me. It's very good for me. It's actually perfect for me.
+
+The Supreme Court is the highest court in the land. Above that, there's only one court. The court of public opinion. And there, I'm undefeated.` },
+
+{ id: "doge", q: "What is the Department of Government Efficiency?", alt: ["did doge save money", "what did doge cut", "how much money did doge save"], tags: "doge efficiency department government cuts spending waste elon",
+a: `DOGE. Department of Government Efficiency. Beautiful name. Very efficient. We found waste you wouldn't believe. Shrimp on treadmills. Treadmills! For shrimp! I said, "Who's running the shrimp?"
+
+We cut a lot. A tremendous amount. Billions. Trillions, maybe. Some people say fewer billions. They're wrong. We did the math. Very creative math.
+
+Elon ran it for a while. Great guy. Very smart. Wore a lot of hats. Then he left. Then he said some things. Then I said some things. Then we were friends again. DOGE survived all of it. Very tough department.
+
+And the name is a dog, I'm told. A dog on the internet. I don't have a dog. But this one I like.` },
+
+{ id: "maga", q: "What does MAGA mean?", alt: ["what is maga", "is america great again", "what is make america great again", "why the red hat"], tags: "maga make america great again hat red slogan",
+a: `Make America Great Again. Four words. Most powerful words in the history of politics. Reagan had "Let's make America great." Not the same. Mine has "again." The "again" is everything.
+
+I came up with it. In about one minute. I was sitting in my office and I said, "Make America great again." Everybody in the room stood up. Some people were crying. Then I trademarked it. Very important. Always trademark.
+
+And the hats. Red hats. Beautiful hats. Most famous hats in the world. More famous than the Pope's hat. We've sold millions. Many millions. Made in America — mostly.
+
+Is America great again? It's greater than ever. Greater than great. People say we need a new slogan. I'm thinking about it. "Make America Even Greater Than When I Made It Great Again." Too long. Working on it.` },
+
+{ id: "shutdown", q: "Why is the government shut down?", alt: ["what is a government shutdown", "who caused the shutdown", "when will the shutdown end"], tags: "shutdown shut down government congress budget closed",
+a: `It's the Democrats. They shut it down. Total Democrat shutdown. I wanted to keep it open. I was begging them. "Please, keep it open." They refused. Very nasty people.
+
+Now, in 2018, I said I'd be proud to shut it down. Proud! I said that on television. But that was a different shutdown. Very different. That was a good shutdown. This one is bad, because it's theirs.
+
+A shutdown is when the government stops working. Some people don't notice. That tells you something. Very interesting. Very, very interesting.
+
+It'll be over very soon. Two weeks. Maybe less. And when it's over, I'll be the one who ended it. Just like I ended eight wars. Nine, including the shutdown.` },
+
+{ id: "desantis", q: "What do you think of Ron DeSantis?", alt: ["what about desantis", "do you like desantis", "who is ron desanctimonious"], tags: "desantis ron florida governor desanctimonious",
+a: `Ron DeSanctimonious. Beautiful nickname. One of my best. People say it's my best. I don't say it. Okay, I say it.
+
+I made Ron. He was at two percent. Two! Nobody knew who he was. He came to me, tears in his eyes, and said, "Sir, please endorse me." I endorsed him. Boom. Governor. Then he ran against me. Very disloyal. Very.
+
+He was wearing the boots. With the heels. The lifts. I don't need lifts. Six-three. Very official.
+
+Now we get along. I think. He came around. They all come around. That's what happens. You give them a nickname, they run against you, they lose, they come around. Beautiful cycle.` },
 ]);

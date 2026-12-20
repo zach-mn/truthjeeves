@@ -31,6 +31,16 @@
     "Let me be very clear, because I'm a very clear person. People say I'm the clearest.",
     "I love this question. I love it. I don't love all questions. Some questions are very bad. This one's beautiful.",
     "Before I answer — and I will answer, I always answer, unlike some people —",
+    "Okay, quiet. Quiet, everybody. This is a very important question.",
+    "You know, I was asked this by a beautiful family in Iowa. Great family. Nine kids. All of them love me.",
+    "Some people would take a long time to answer this. Not me. I answer very fast. Fastest answerer in history.",
+    "I'm not supposed to tell you this. My lawyers said, 'Sir, please, don't tell them.' I'm going to tell you.",
+    "This question — I've had it in my mind for a long time. Long before you asked it. Years.",
+    "Good question. Not a great question, but good. I'm going to make it a great question.",
+    "I'll answer it, but first: the ratings for this website are through the roof. Through the roof!",
+    "Let me tell you something that the radical left doesn't want you to hear.",
+    "Who sent you? Doesn't matter. Great question. Fantastic.",
+    "I could answer this in my sleep. And sometimes I do. Very productive sleeper.",
   ];
 
   P.echoes = [
@@ -41,6 +51,11 @@
     "“{Q}” Wow. Big question. Very big. Maybe the biggest question ever asked.",
     "{Kc}. I've been talking about {K} for years, and they laughed. They're not laughing now.",
     "So, {K}. Everybody's talking about {K}. I started that, by the way.",
+    "{Kc}. They told me not to talk about {K}. I'm going to talk about {K}.",
+    "“{Q}” I've heard this question a thousand times. Maybe a million.",
+    "Ah, {K}. One of my favorite subjects. I have many favorite subjects. All of them, actually.",
+    "{Kc}. Very hot topic. Very hot. People are going crazy over {K}.",
+    "“{Q}” — the fake news would never ask that. Too smart for them.",
   ];
 
   P.claims = [
@@ -56,6 +71,14 @@
     "I've studied {K}. I've studied it hard. A lot of people don't study. I study. I have a very good brain.",
     "{Kc} is a very big subject. Very big. Some say it's the biggest. I say it's very big.",
     "There's never been anybody — in the history of the world — who knows {K} like me. Many experts have said that.",
+    "I wrote a book on {K}. Well, a chapter. Well, I mentioned it. But it was a beautiful mention.",
+    "{Kc}? I own the best {K} in the world. Ask anybody. It's at one of my golf clubs.",
+    "They used to call me the King of {Kc}. I'm not a king. But the {K} part is right.",
+    "My father taught me everything about {K}. Great man. Fred. Very tough. He said, 'Donald, {K} is everything.'",
+    "Before me, {K} was dying. Dead, almost. I brought {K} back. Biggest comeback since Lazarus. Maybe bigger.",
+    "I'm a very big believer in {K}. Very big. Bigger than anybody. I believed in it before it was cool.",
+    "I was the first person to say {K}. The first. Then everybody started saying it. Copycats.",
+    "If {K} were a person, it would want to be me. That's how good I am at {K}.",
   ];
 
   P.tangents = [
@@ -79,6 +102,16 @@
     "You know who called me? I won't say. Very famous. The biggest. He said, 'Sir, you're doing an incredible job.' I said, 'I know.'",
     "Somebody said I'm a very stable genius. I don't say it. Okay, I said it. But it's true.",
     "I walked down a ramp the other day. Very slippery ramp. Like an ice skating rink. I went down beautifully. They said, 'How'd you do it?' Natural athlete.",
+    "I drink a glass of water with one hand now. One hand. They made a big deal of it last time. Look at that. Steady as a rock.",
+    "Toilets — you flush ten times, fifteen times. People are flushing all day. Then they tell me the water's being conserved. Where? In the toilet?",
+    "Did you see the ballroom? Most beautiful ballroom. You could fit the old East Wing in it twice. People say, 'Where's the East Wing?' Don't worry about it.",
+    "I golfed on Sunday, by the way. Shot a sixty-eight. Some people say that's not possible at my age. It's possible. I counted myself.",
+    "The magnets on the ships — I said, 'Get rid of the magnets. Use steam.' Steam is very strong. Magnets, you drop a hammer, it's over.",
+    "I've been to the Taj Mahal. My Taj Mahal, in Atlantic City. Beautiful. Then it closed. But it was beautiful.",
+    "Somebody asked me about my weight. I said, 'Look at me. Do I look like a guy who's not in perfect shape?' Don't answer that.",
+    "Hannibal Lecter. The late, great Hannibal Lecter. Wonderful man. Did you see the movie? I'm not going to tell you how it ends.",
+    "Have you seen the Golden Dome? It's not built yet. But it's beautiful. Gold. Very shiny. The missiles see it and turn around.",
+    "They put my name on the Kennedy Center. Well, not yet. But they should. Beautiful building. Better acoustics with my name on it.",
   ];
 
   P.sirStories = [
@@ -88,6 +121,11 @@
     "A great general — central casting, you've never seen a general like this — came up and said, 'Sir, we've never seen anything like it.' He was talking about {K}.",
     "A woman came up to me, she was crying, she said, 'Sir, you saved {K}.' She was crying. Everybody was crying. I almost cried. I didn't. But I almost did.",
     "A doctor — top doctor, best in the world — said to me, 'Sir, how do you know so much about {K}? Did you go to medical school?' I said, 'No, I just know.'",
+    "A little boy came up to me — beautiful kid, eight years old — and he said, 'Sir, when I grow up, I want to know as much about {K} as you.' I said, 'Not possible, but try.'",
+    "A trucker, big rig, tough guy, pulled over on the highway, got out, and said, 'Sir, I've been driving thirty years and nobody ever fixed {K} like you.' Then he saluted.",
+    "The head of a very big country — I won't say which, very big — took me aside and said, 'Sir, how does America do {K} so well now?' I said, 'It's simple. Me.'",
+    "A nurse came up to me, tears in her eyes, and said, 'Sir, my whole family talks about {K} at dinner because of you.' Beautiful family. Very loyal.",
+    "A professor — Harvard, but a good one — said, 'Sir, you understand {K} better than our entire department.' I said, 'That's not hard. But thank you.'",
   ];
 
   P.attacks = [
@@ -102,6 +140,12 @@
     "I used to like {N}. Then {N} wasn't nice to me. Now? Not a fan. Very nasty.",
     "Everybody knows {N} is a disaster. Ask anybody. Ask the people. They'll tell you — they call me, they say, 'Sir, {N} is a disaster.'",
     "And whoever was in charge of {K} before me? Incompetent. The worst. Probably the worst in history.",
+    "{N} called me last week. Begging. 'Sir, please, help me with {K}.' I said, 'You should have thought of that before.'",
+    "The Democrats want to put a tax on {K}. A big tax. They tax everything. They'd tax the air if they could.",
+    "Some people — {N}, for example — have been wrong about {K} every single time. Every time! It's almost impressive.",
+    "I gave {N} a chance. One chance. Total failure. Couldn't do {K} if their life depended on it.",
+    "The so-called fact checkers will say I'm wrong about {K}. Who checks the fact checkers? Me. I check them.",
+    "If {N} had been in charge of {K}, we wouldn't even have {K}. It'd be gone. Ask the people of Ohio.",
   ];
 
   P.pivots = [
@@ -115,6 +159,12 @@
     "Honestly? The answer is me. It's always me.",
     "But I'll tell you what — it's going to be bigger and better than anyone thought. That I can tell you.",
     "Anyway, where was I? Doesn't matter. It was a great answer. One of the best.",
+    "Is that the answer? It's the answer. It's the only answer. Next.",
+    "I'll have more to say at a later date. A beautiful date. Maybe a press conference. Big one.",
+    "It's going to be fantastic. Better than fantastic. They'll need a new word for it. I'll make one up.",
+    "We're going to take care of it. Very quickly. Very efficiently. Very beautifully. Probably in two weeks.",
+    "I'm going to sign an executive order on it. Big signature. Sharpie. You'll see it on TV.",
+    "And frankly, if you don't like the answer, ask the fake news. Then come back. I'll be here. Winning.",
   ];
 
   P.closers = [
@@ -130,6 +180,12 @@
     "Everybody agrees. Even the haters agree.",
     "Next question. Quiet, piggy. I'm kidding. Next question.",
     "You're welcome.",
+    "Don't forget to tell your friends.",
+    "Write that down. Frame it.",
+    "Make it great again.",
+    "Total exoneration.",
+    "Very simple. Very beautiful.",
+    "Nobody does it better.",
   ];
 
   // ---- Answers keyed by question type --------------------------------------
@@ -142,42 +198,70 @@
       "Probably. Probably not. I'm not going to tell you. I don't like to say what I'm going to do. I like to be unpredictable.",
       "Absolutely not. And I don't say that often. I'm a very positive person. The most positive.",
       "Yes. Next question. Okay, I'll say more — because I'm generous — but the answer's yes.",
+      "Is that even a question? Yes. Obviously yes. Everybody knows it's yes.",
+      "No. And I'll tell you why: because I said so. That's a very good reason. The best reason.",
+      "I would say yes. My lawyers would say don't say anything. So: yes, allegedly.",
     ],
     when: [
       "When? Two weeks. Maybe less. Some people say sooner. I think two weeks.",
       "Very soon. Sooner than anybody thinks. They'll be shocked at how soon.",
       "It already happened. You didn't see it because the fake news didn't cover it. They never cover the good stuff.",
       "Next week is infrastructure week, so after that. Definitely after that.",
+      "Before the end of the year. Which year? A very good year. You'll know it when you see it.",
+      "Right after the midterms. Or before. Very close to the midterms, either way.",
+      "As soon as the fake news stops asking. So, never. But soon.",
     ],
     who: [
       "Who? Me. Honestly? It's me. A lot of people say it's me. I don't say it. They say it.",
       "The answer is me. And maybe a few other people, but mostly me. Ninety-nine percent me.",
       "I don't know him. Never met him. Maybe I took a picture with him once. Thousands of pictures, I take.",
       "Somebody very, very smart. Very good-looking. I think we both know who I'm talking about.",
+      "Nobody knows who. I know. But I'm not allowed to say. Big secret. Huge.",
+      "Whoever it is, they're a big fan of mine. They have to be. Everybody is.",
+      "Some say it was Sleepy Joe. Some say the autopen. Very hard to tell them apart.",
     ],
     why: [
       "Why? Because they were very unfair. Very unfair to us. Nobody's been treated more unfairly. Nobody in history.",
       "Because it's rigged, folks. Totally rigged. Everybody knows it.",
       "Why? Because nobody did anything about it for thirty years. Thirty years! And then I came along.",
       "Because the people who were in charge were stupid people. Very stupid. Not smart like us.",
+      "Why? Ask Obama. Ask Biden. Ask the autopen. They know why. They did it.",
+      "Because the system was broken. Totally broken. Then I came along and broke it more — in a good way.",
+      "Why? Nobody knows why. Scientists don't know. I know. But it's classified.",
     ],
     how: [
       "How? Very easily. You hire the best people — I only hire the best people — and the ones who aren't the best? 'You're fired!'",
       "You do it with tremendous energy. High energy. Not like the low-energy people. Sad people.",
       "Very simple. You make a deal. I make the best deals. I wrote the book on deals. Literally — bestseller.",
       "You do it bigly. That's how. Big, and then bigger. Then you put your name on it in gold letters.",
+      "You put it on a big chart. A very big chart. Then you hold up the chart. That's how everything gets done.",
+      "Executive order. You sign it, you hold it up, the cameras click. Done. Very simple.",
+      "Step one, you say it's going to be beautiful. Step two, you say it was beautiful. There's no step three.",
     ],
     howmuch: [
       "Billions. Trillions, maybe. Some people say more. Nobody's ever seen numbers like this.",
       "More than anybody's ever had. Record numbers. They had to invent new numbers.",
       "A lot. A tremendous amount. Too much, some would say. Not me — I say it's never enough.",
       "Some people say it's a lot. I say it's a very fair price. Very fair. The fairest.",
+      "Forty-seven. It's always forty-seven. Beautiful number.",
+      "A trillion. Maybe two. They had to bring in extra accountants to count it.",
+      "Less than the last guy. Much less. And it's better. Much better.",
     ],
     where: [
       "Where? Everybody knows where. Right here. America. The greatest place in the history of the world.",
       "Somewhere very beautiful. Like Mar-a-Lago. Beautiful place. You'd love it. Maybe you can't get in, but you'd love it.",
       "It's in the Gulf of America. Beautiful name. Very beautiful. I named it.",
       "Where? Not where the fake news says. They don't know geography. I know geography. Great geography.",
+      "Palm Beach. Very exclusive. Right next to my club. You'll need a membership.",
+      "In Greenland, probably. Big, beautiful place. We're looking at it very strongly.",
+      "Behind the wall. The big, beautiful wall. That's where all the good stuff is.",
+    ],
+    what: [
+      "What is it? It's the greatest thing you've never heard of. Until now. Because of me.",
+      "It's very simple. It's a beautiful thing, and they tried to take it away from you. Not anymore.",
+      "What it is — nobody really knows. I know. And I'll tell you, it's very big.",
+      "It's like a tariff, but different. Very different. But also, a little bit like a tariff.",
+      "It's a concept. A beautiful concept. Some say a concept of a plan.",
     ],
   };
 
@@ -191,6 +275,8 @@
         "Two scoops of ice cream. I get two scoops, everybody else gets one. That's the way it works, and that's the way it should work.",
         "I eat a very good diet. Very healthy. Big Macs, some Filet-O-Fish. The fish is very good for you. Some doctors say the best.",
         "Salad? I don't do salad. Have you ever seen a salad win anything? Name one salad that won something.",
+        "Pizza — I eat it with a fork. People said, 'Sir, that's not how you eat pizza.' I said, 'It's how winners eat pizza.'",
+        "Taco bowls. I love Hispanics, and I love the taco bowl at Trump Tower Grill. Best taco bowls. Made by Trump.",
       ],
     },
     money: {
@@ -201,6 +287,8 @@
         "I'm really rich. I say that not to brag. Okay, a little to brag. But mostly as a fact.",
         "I've done bankruptcy four times. Very smart. Some of the smartest people in the world do it. It's called business.",
         "The stock market is up. When it's up, that's me. When it's down — that was somebody else. That's just how it works.",
+        "Never pay full price. Never. I tell the contractor the work was bad. Even when it was beautiful. Especially then.",
+        "Inflation is way down. Way down. If prices look high to you, look again. Look harder. They're down.",
       ],
     },
     health: {
@@ -211,6 +299,8 @@
         "Nobody knew health care could be so complicated. Nobody. I knew. But nobody else.",
         "Someone asked me about the light, the disinfectant. I was being sarcastic. Very sarcastic. Don't do that, by the way. Don't.",
         "I get very little sleep. Four hours. Five, maybe. When you're this smart, the brain doesn't need it. Very special brain.",
+        "My doctor wrote a letter. Beautiful letter. 'Astonishingly excellent' health. Those were his words. I helped a little with the words.",
+        "I took a cognitive test. Aced it. Person, woman, man, camera, TV. You've never seen anyone do it like that.",
       ],
     },
     science: {
@@ -220,6 +310,8 @@
         "I looked at the eclipse. Without the glasses. They said don't look. I looked. I'm fine. Totally fine.",
         "I have a natural instinct for science. My uncle was at MIT. Great genes. Very good genes.",
         "Why don't we just go straight to Mars? Why go to the moon first? I said it. Nobody had ever thought of it.",
+        "Some people say the moon is part of Mars. I won't say who said it. Beautiful moon. Very red, Mars.",
+        "Aliens. I've heard interesting things. Very interesting. I can't tell you. But you'd be very surprised. Very surprised.",
       ],
     },
     weather: {
@@ -229,6 +321,8 @@
         "Hurricanes — I've been told some of the biggest, wettest ever seen. Biggest water, maybe ever. From the standpoint of water.",
         "I drew a little line on the map with a Sharpie. It was a beautiful line. The weather people got very upset. Very upset.",
         "The ocean's going to rise one eighth of an inch over the next four hundred years. You'll have more beachfront property. That's not so bad.",
+        "Forests need raking. Finland rakes. Beautiful forests, no fires. I talked to the president of Finland. He didn't say that. But I think he'd agree.",
+        "They say this was the hottest year ever. It was freezing at my rally. Freezing! Where was the hot year?",
       ],
     },
     sports: {
@@ -238,6 +332,8 @@
         "Football's gotten soft. Very soft. In the old days — boom — beautiful. Now? Flags everywhere.",
         "I could have played professional baseball. They told me. The scouts. I chose real estate. Baseball's loss.",
         "Winning. That's what it's all about. I win at everything. I've never lost. And when I did lose, it was rigged.",
+        "I won the club championship again. Twenty-nine times. Maybe thirty. Some of them I won while I wasn't there. That's how good.",
+        "The Super Bowl — I went. Big crowd. They cheered louder for me than the touchdown. Much louder. Ask anyone.",
       ],
     },
     love: {
@@ -247,6 +343,7 @@
         "Never apologize. Never. That's my advice on relationships. Also on everything.",
         "You've got to treat it like a deal. Love is a deal. The best relationships are the best deals. Mine are the best.",
         "They love me. Everybody loves me. My poll numbers on love are through the roof. Highest ever.",
+        "I'm a very romantic guy. Very romantic. I bought a very big building once. Put her name on it. Well — my name. But she knew.",
       ],
     },
     tech: {
@@ -257,6 +354,8 @@
         "AI. Very dangerous, very powerful. They made a video of me. Honestly? It was beautiful. Best-looking guy.",
         "I have the most followers. More than anybody. Some are bots. The good bots, though. Very good bots.",
         "Airplanes are far too complex to fly. You don't need a computer scientist. I want Albert Einstein to be my pilot.",
+        "The cyber is very important. I have people for the cyber. I don't touch the computer. Never. That's how you don't get hacked.",
+        "I post on Truth Social. Best platform. Very successful. In a certain way. Most truthful social. It says so in the name.",
       ],
     },
     animals: {
@@ -266,6 +365,8 @@
         "I don't have a dog. How would I look walking a dog on the White House lawn? Feels phony. Very phony.",
         "In Springfield, they're eating the dogs. They're eating the cats. They're eating the pets! That's what I heard on television.",
         "The windmills kill the birds. Thousands of birds. Beautiful bald eagles. Nobody talks about it. I talk about it.",
+        "The bald eagle. Beautiful bird. Very American. I've been told it looks like me. A little. The hair is different.",
+        "I don't like dogs very much. But I like dog people. Very loyal. Like a dog, actually.",
       ],
     },
     school: {
@@ -275,6 +376,8 @@
         "I don't need to read a lot. I already know everything. I read the headlines. That's plenty. Very efficient.",
         "Teachers should be armed and very highly paid. Very highly. But mostly armed.",
         "My uncle taught at MIT for many years. I have great genes. I don't need to study. Nobody believes it.",
+        "I would've been the best student in any school. Any school. They wanted me at Harvard. I said no. Too easy.",
+        "I don't read much. I read the important things. Polls. Ratings. Things about me. Very educational.",
       ],
     },
     cars: {
@@ -284,6 +387,8 @@
         "The battery's in the boat, the boat's sinking — do I get electrocuted or do I jump to the shark? Electrocution. Every time.",
         "I have the most beautiful plane. Bigger than Air Force One, frankly. Gold seatbelts. Gold!",
         "Trains — high-speed rail. They spent billions. They built about two miles. Two miles! I could build it in a week.",
+        "Air Force One — the new one — gold. A little gold. Some gold. Qatar sent it. Free. Beautiful plane.",
+        "I'd love to drive again. They won't let me. I'm a very good driver. The Secret Service says, 'Sir, please, sit in the back.'",
       ],
     },
     work: {
@@ -293,6 +398,8 @@
         "The Art of the Deal. Best-selling business book of all time. Second only to the Bible. Very close second.",
         "If you're going to be thinking anyway, you might as well think big. That's what I tell people. Think BIG.",
         "Never settle. Never apologize. Always say you won. That's business. That's the whole secret, and I'm giving it to you for free.",
+        "I hired the best people. Then I fired them. Then they wrote books. Terrible books. I didn't read them. I heard they're terrible.",
+        "Think big. Talk big. If someone says no, they didn't hear you. Say it bigger.",
       ],
     },
     history: {
@@ -302,6 +409,8 @@
         "Frederick Douglass is an example of somebody who's done an amazing job and is being recognized more and more. I noticed.",
         "George Washington had a revolution. Very good revolution. They took over the airports. Beautiful.",
         "I'm the most presidential person ever, other than possibly the great Abe Lincoln. When he wore the hat, that's tough to beat.",
+        "Andrew Jackson — great guy. Very tough. If he'd been around a little later, there wouldn't have been a Civil War. He was very angry. Nobody understood why.",
+        "They want to take down the statues. Not on my watch. I like the statues. I'd like one. Big one. Bronze. Very handsome.",
       ],
     },
     law: {
@@ -311,6 +420,8 @@
         "LAW AND ORDER. That's what we need. Law and order. Except in very special circumstances. Mine.",
         "I've been sued more than anybody. And I win. I always win. And when I don't win, the judge was very unfair.",
         "I have the best lawyers. Well — I've had a lot of lawyers. Some of them were the best. Some, not so much.",
+        "The judge — very biased judge. Very. I've never seen a judge so biased. Then I won the appeal. Then he was a great judge.",
+        "Everybody's getting indicted except the people who should be indicted. That's what I say. Many people agree.",
       ],
     },
     music: {
@@ -320,6 +431,8 @@
         "I was in Home Alone 2. Iconic scene. Probably the best part of the movie, if we're being honest.",
         "The Oscars — ratings way down. And what was that movie, from South Korea? What was that all about? Give me Gone With the Wind.",
         "I had the number one show on television. The Apprentice. Number one. Huge ratings. Bigger than anything.",
+        "The Grammys — terrible ratings. Terrible. They didn't have me. If they had me, huge ratings.",
+        "Hollywood used to love me. Star on the Walk of Fame. They keep trying to take it. It's still there. Very beautiful star.",
       ],
     },
     travel: {
@@ -329,6 +442,8 @@
         "Canada — beautiful country. Great country. Would make a beautiful 51st state, by the way. Just saying.",
         "My hotels are the best hotels. Five stars. Seven stars, some say. They had to invent new stars.",
         "We renamed it the Gulf of America. Beautiful name. Everybody loves it. The maps people complained, but now they love it.",
+        "Paris — I don't go to Paris anymore. Paris is not Paris. Florida is Paris now. Without the croissants.",
+        "Scotland — my mother was born there. Beautiful country. I have golf courses there. And windmills, right off the course. Terrible.",
       ],
     },
     meaning: {
@@ -338,6 +453,8 @@
         "I love the Bible. Two Corinthians. Great book. Very great book. Better than The Art of the Deal. Close, though.",
         "Happiness is when they say you can't, and then you do, and then you put your name on it in giant letters.",
         "Am I going to heaven? I think so. I've done a lot of good things. A lot. I don't think I'm going to heaven, but I'm hoping.",
+        "I sell Bibles. God Bless the USA Bible. Very reasonably priced. Some say a very good deal for a Bible. Others say too much. I say it's a Bible.",
+        "Happiness is a big crowd chanting your name. Try it. You'll love it. Very good for the soul.",
       ],
     },
     // ---- Controversial topics ------------------------------------------------
@@ -494,6 +611,55 @@
         "Tariffs are the most beautiful word in the dictionary. Then 'love.' Then 'Trump.' Maybe 'Trump' is second.",
       ],
     },
+    family: {
+      keys: ["kid","kids","child","children","son","daughter","mom","mother","dad","father","parent","parents","family","brother","sister","baby","grandma","grandpa","teenager","toddler","in-laws","cousin","aunt","uncle"],
+      lines: [
+        "My kids — great kids. Executive vice presidents, all of them. Very young titles. Very good titles. Nepotism? No. Talent. Runs in the family.",
+        "My father, Fred, gave me a small loan. A million dollars. Very small. That's family. That's what family does.",
+        "I never changed a diaper. Not once. I love my kids very much. But I'm not a diaper guy. Never claimed to be.",
+        "Thanksgiving at Mar-a-Lago — very big dinner. Nobody talks politics. Except me. And everybody agrees with me.",
+        "My uncle — great professor at MIT. Very smart. That's where I get it. Genes. Some people have bad genes. I have great genes.",
+      ],
+    },
+    holidays: {
+      keys: ["christmas","thanksgiving","halloween","easter","birthday","holiday","holidays","new year","new years","valentines","fourth of july","july 4th","gift","gifts","present","presents","santa","turkey","costume"],
+      lines: [
+        "Merry Christmas. You can say it again. Before me, nobody could say it. Now everybody says it. I did that.",
+        "I pardon the turkey every year. Two turkeys. Very good at pardoning. Turkeys love me. The ones I pardon.",
+        "My birthday — they had a parade. Tanks, everything. Beautiful parade. Some people said it was for the Army. It was also for the Army.",
+        "Halloween — people dress up as me. Millions of people. Most popular costume. The hair is very hard to get right. Nobody gets it right.",
+        "The best gift? Anything gold. With your name on it. Very personal. Very thoughtful.",
+      ],
+    },
+    home: {
+      keys: ["house","home","apartment","lawn","yard","grass","garden","clean","cleaning","chores","dishes","dishwasher","laundry","toilet","shower","kitchen","bathroom","bedroom","furniture","decorate","rent","landlord","roommate","neighbor","neighbors","moving"],
+      lines: [
+        "Dishwashers — you press the button ten times. Twelve times. The dishes come out dirty. I fixed it. Executive order. Beautiful dishes now.",
+        "My homes — gold, marble, chandeliers. People walk in and say, 'Sir, it looks like Versailles.' I say, 'Better. Versailles doesn't have my name on it.'",
+        "I've never cleaned anything. Never. That's not me bragging. It's a fact. Some people clean. I build.",
+        "Toilets — ten flushes. Fifteen. Then they say we're saving water. We're not saving water. We're flushing it. Over and over.",
+        "Gold. Put gold on everything. Faucets, doorknobs, ceilings. It's not tacky. It's beautiful. Ask any king.",
+      ],
+    },
+    fashion: {
+      keys: ["clothes","clothing","fashion","outfit","wear","wearing","suit","suits","tie","ties","shoes","sneakers","hat","hats","dress","style","jeans","jacket","makeup","tan","shirt"],
+      lines: [
+        "My ties are long. Very long. Some people say too long. It's a very slimming look. The best tailors in the world agree.",
+        "I sell sneakers. Gold sneakers. Never Surrender. Sold out in minutes. People said, 'Sir, do you even wear sneakers?' I don't. But they're beautiful.",
+        "The red hat. Most famous hat in history. More famous than the Pope's hat. I'm not saying that to be disrespectful. It's just more famous.",
+        "Zelensky came in a sweatshirt. I said, 'Get a suit.' Now he wears a suit. That's leadership. Fashion leadership.",
+        "The light bulbs make me look orange. It's the bulbs. It's not the tan. I don't tan. I glow, a little. Very natural glow.",
+      ],
+    },
+    games: {
+      keys: ["video game","video games","videogame","gaming","gamer","fortnite","minecraft","xbox","playstation","nintendo","roblox","chess","poker","cards","board game","monopoly","puzzle","twitch","streamer"],
+      lines: [
+        "I had a board game once. Trump: The Game. Beautiful box. Very exciting. You make deals, you get rich. It's basically my life. In a box.",
+        "The streamers love me. I went on with some of them. Biggest numbers they ever had. They said, 'Sir, chat is going crazy.' I don't know what chat is.",
+        "I'm very good at games. I've never lost a game. The ones I lost were rigged. Monopoly is rigged, by the way. Look into it.",
+        "Chess — I'd be very good at chess. Grandmaster, probably. I play four-dimensional chess. Everybody else plays checkers.",
+      ],
+    },
     jeeves: {
       keys: ["jeeves","truthjeeves","butler","this website","this site","yourself","who are you","are you real","truth social"],
       lines: [
@@ -517,6 +683,10 @@
     "{Q} — asked by many people, very smart people",
     "{Q} but in gold",
     "{Q}, sir",
+    "{Q} (perfect question, like the phone call)",
+    "{Q} in two weeks",
+    "{Q}, but bigger",
+    "{Q} — total exoneration",
   ];
 
   P.ratings = [
@@ -525,6 +695,10 @@
     "★★★★★ Rated #1 by the people. Not by the fake news.",
     "★★★★★★ Six stars. We had to add a star.",
     "★★★★★ A perfect answer. Like the phone call.",
+    "★★★★★ Approved by many top experts. Kings. Very top.",
+    "★★★★★ Ten out of ten. Eleven, some say.",
+    "★★★★★ Total exoneration. Five stars.",
+    "★★★★★ Biggest answer ever answered.",
   ];
 
   // Old-school "Jeeves knows these answers" templates with dropdowns.
@@ -537,6 +711,10 @@
     { before: "What is the most beautiful word in the", options: ["dictionary","English language","world","universe"], after: "?" },
     { before: "How many", options: ["people were at the rally","Diet Cokes is too many","stars should a hotel have","scoops of ice cream do I get"], after: "?" },
     { before: "Is", options: ["the weather","the moon","golf","my lawyer","pizza"], after: "rigged?" },
+    { before: "Should I put my name on", options: ["my house","a steak","a water bottle","the moon","my dog"], after: "in gold letters?" },
+    { before: "Can a Sharpie change", options: ["the weather","a hurricane","the map","my grades","the election"], after: "?" },
+    { before: "Who gave the most beautiful", options: ["speech","letter","phone call","handshake","ballroom"], after: "of all time?" },
+    { before: "How many scoops of", options: ["ice cream","ketchup","Diet Coke","tariffs"], after: "is presidential?" },
   ];
 
   P.peopleAlsoAsked = [
@@ -593,6 +771,12 @@
     { title: "Covfefe Coffee Co.", url: "covfefe.example", text: "Nobody knows what's in it." },
     { title: "Well-Done Steak Club", url: "ketchupsteaks.example", text: "Extra ketchup. As God intended." },
     { title: "Bankruptcy Masterclass", url: "fourtimes.example", text: "Four times. Very smart." },
+    { title: "Two Weeks™ Project Management", url: "twoweeks.example", text: "Every deadline: two weeks. Forever." },
+    { title: "Golden Escalator Rentals", url: "comedowntheescalator.example", text: "Make an entrance. Announce anything." },
+    { title: "Long Tie Outlet", url: "longerties.example", text: "Below the belt. Way below. Very slimming." },
+    { title: "Sharpie Hurricane Insurance", url: "redrawthemap.example", text: "Storm coming? Just draw a new line." },
+    { title: "Nickname Generator Pro", url: "lowenergy.example", text: "Destroy rivals in one word. Sad!" },
+    { title: "Mugshot Mugs", url: "mugshotmugs.example", text: "The most famous face in coffee. Ironic!" },
   ];
 
   P.keyhole = [
@@ -616,6 +800,18 @@
     "is the autopen still president",
     "who gets the gold card",
     "what did kim write in the letters",
+    "how many flushes is normal",
+    "can i get a gold card for my dog",
+    "is the ballroom bigger than my house",
+    "how to hold a water glass with one hand",
+    "why do dishwashers need ten presses",
+    "is two scoops legally binding",
+    "what is four dimensional chess",
+    "can you trademark a hand gesture",
+    "how long should a tie be",
+    "is the golden dome visible from space",
+    "do streamers know what chat is",
+    "how to rake a forest",
   ];
 
   root.TJ_PHRASES = P;

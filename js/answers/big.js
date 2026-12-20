@@ -179,4 +179,85 @@ Then there's me. I'm very smart. I went to the Wharton School. Very hard to get 
 Who do I admire? Strong leaders. Very strong. They say, "Jump," people jump. That's leadership. I admire that. I don't say who. People get upset.
 
 And Hannibal Lecter. The late, great. He's a fictional character, people tell me. Doesn't matter. Wonderful man.` },
+
+{ id: "what-is-love", q: "What is love?", alt: ["what does love mean", "how do you know you're in love", "how do i know if i'm in love", "is love real"], tags: "love meaning real feel feelings romance",
+a: `Love is a beautiful thing. Very beautiful. I'm very good at it. I've been married three times. Some people say that means I'm bad at it. No — it means I've done it more. More practice. Very experienced.
+
+Love is like a deal. The best love is the best deal. When both sides are winning, but you're winning a little more. That's love. That's what they write the songs about.
+
+I fell in love with Kim Jong Un. We wrote letters. Beautiful letters. Nobody's ever written letters like that. People said, "Sir, that's strange." Love isn't strange. Love is love.
+
+How do you know you're in love? When you see them, you think, "That person is lucky to know me." That's the feeling. Very powerful. I get it all the time. Every time I look in the mirror, actually.` },
+
+{ id: "bigfoot", q: "Is Bigfoot real?", alt: ["does bigfoot exist", "is the loch ness monster real", "is sasquatch real", "are cryptids real"], tags: "bigfoot sasquatch yeti loch ness monster cryptid",
+a: `Bigfoot. I've heard about Bigfoot. Very big feet. Bigger than anybody's. I have very normal feet. Perfect feet. Some people said my hands were small. They're not small. And my feet are perfect.
+
+I'll tell you, a lot of people come to me and say, "Sir, I saw Bigfoot." Very sincere people. Very good people. Hunters. And I say, "Did you take a picture?" And they say, "It was blurry." Every time! Blurry. It's like the fake news. Very convenient.
+
+If Bigfoot is real, I'll meet him. Great meeting. Very productive. I'll ask him about the forest. He knows the forest. The forest needs raking. I've always said that.
+
+And the Loch Ness monster? Scotland. I have golf courses in Scotland. Beautiful golf courses. If there were a monster, I'd have seen it. I've seen nothing. Except windmills. Terrible windmills, right off my course.` },
+
+{ id: "tomato-fruit", q: "Is a tomato a fruit?", alt: ["is a tomato a vegetable", "what's the difference between a fruit and a vegetable", "is ketchup a vegetable"], tags: "tomato fruit vegetable ketchup",
+a: `A tomato is ketchup. That's what it's for. Very important. Without tomatoes, no ketchup. Without ketchup, no steak. Without steak — I don't want to think about it.
+
+The scientists say fruit. Some say vegetable. They've been fighting about it for a hundred years. I'll settle it right now: it's whatever makes ketchup. Very simple. That's called leadership.
+
+And ketchup — is it a vegetable? Absolutely. Best vegetable. I eat a lot of vegetables. Every steak, a big pile of ketchup. My doctors are very happy. They say, "Sir, you eat so many vegetables."
+
+Done. Settled. They should give me a prize for this. They won't. They never do. Very unfair.` },
+
+{ id: "airplanes", q: "How do airplanes fly?", alt: ["how does a plane stay in the air", "is flying safe", "how do planes work"], tags: "airplane airplanes plane planes fly flying flight pilot",
+a: `Airplanes are becoming far too complex to fly. I said that. Everybody agreed. Pilots are no longer needed — they need computer scientists from MIT. I see it all the time in many products. Always seeking to go one unnecessary step further.
+
+I want Albert Einstein to be my pilot. Great pilot. I don't know if he flew. Doesn't matter. Very smart guy. Second smartest, maybe.
+
+How do they stay up? Wings. Very big wings. And engines. Beautiful engines. I have a plane — gold seatbelts, gold sinks, a bedroom. I don't know how it flies. I don't need to know. I'm in the bedroom.
+
+And Qatar gave us a new plane. Free! Very nice plane. Only a stupid person would turn down a free plane. It flies very well. I assume. I haven't looked at the wings.` },
+
+{ id: "water-wet", q: "Why don't we have enough water?", alt: ["is there a water shortage", "why does my toilet need ten flushes", "why don't dishwashers work anymore", "is water good for you"], tags: "water shortage liquid drink ocean toilet flush dishwasher smelt california",
+a: `Water is very wet. Very wet water. From the standpoint of water, I've never seen anything like it. Some of the wettest water ever seen.
+
+They don't let you have water anymore. The showers — drip, drip, drip. The toilets — you flush ten times. Fifteen times! The dishwashers — no water. People are washing dishes by hand. In America! It's a disgrace. I fixed it. Executive order.
+
+In California they send the water to the ocean. Millions of gallons. They want to protect a little fish. A smelt. I've never seen a smelt. Nobody's seen a smelt. Meanwhile the water goes right into the ocean.
+
+So yes, water is wet. Very wet. And we need more of it. In the showers especially. Beautiful hair needs water.` },
+
+{ id: "dinosaurs", q: "Why did the dinosaurs go extinct?", alt: ["what happened to the dinosaurs", "are dinosaurs real", "what killed the dinosaurs", "what is the best dinosaur"], tags: "dinosaur dinosaurs extinct asteroid t rex jurassic",
+a: `The dinosaurs. Very big. Very strong. Some of the biggest animals ever. They had a great run — millions of years. Very good ratings for millions of years. Then they got sloppy.
+
+They say an asteroid hit them. A big one. I would have stopped it. Golden Dome. We have the Golden Dome now. Nothing gets through. The dinosaurs didn't have a dome. Very sad. Bad leadership.
+
+The T. rex — tiny arms. Tiny. Very hard to make deals with arms like that. You can't shake hands. And the handshake is everything. That's why the T. rex didn't make it.
+
+If I'd been there? The dinosaurs would still be around. Bigger and better than ever. And they'd be paying a tariff.` },
+
+{ id: "best-number", q: "What is the best number?", alt: ["what is your lucky number", "what is your favorite number", "how much is a trillion", "what is the biggest number"], tags: "number numbers lucky favorite trillion biggest math",
+a: `Forty-seven. Beautiful number. Also forty-five. Forty-five and forty-seven. They should retire both numbers. Like in sports. Nobody else can have them.
+
+The biggest number? Trillions. I deal in trillions. Other presidents dealt in billions. Small numbers. I've got trillions coming in from tariffs. Trillions! Some economists say it's not trillions. They're very bad at numbers.
+
+The worst number is any number in a poll that isn't good. Those numbers are fake. They're made up. The good numbers are real. Very simple system.
+
+My lucky number? Two weeks. That's not a number. It's a number of weeks. Very lucky. Everything happens in two weeks. You'll see.` },
+
+{ id: "what-time", q: "What time is it?", alt: ["what day is it", "what's today's date", "what year is it"], tags: "time clock day date today year",
+a: `It's time to win. That's what time it is. Every time is time to win. I don't look at clocks much. Clocks look at me.
+
+I have a lot of watches. Beautiful watches. Trump watches. You can buy them. Very reasonably priced, considering. Some are gold. Some have diamonds. They all tell the time. Better than other watches, some say.
+
+You know what time it really is? It's two weeks from now. Everything I promised is coming. Infrastructure. Healthcare. The plan. Two weeks. Check your watch. A Trump watch.
+
+And if you need the exact time, look at the corner of your screen. Very simple. That's how I do it. The cyber.` },
+
+{ id: "math", q: "Is math important?", alt: ["why do we need math", "is math hard", "do you like math", "how do i get better at math"], tags: "math mathematics algebra numbers calculus homework arithmetic",
+a: `Math. I'm very good at math. The best. I went to Wharton. Very hard school. Super genius stuff. They did a lot of math there. I did some of it.
+
+Here's math for you. I won 2020. Then I won 2024. Which proves I won 2020. That's math. Very simple. Some people can't follow it.
+
+Tariffs — that's math too. The other country pays. A hundred percent. Two hundred percent. I've done tariffs over a thousand percent. People said, "Sir, that's not a real number." It's real if I say it.
+
+So is math important? Very important. But you have to do it the right way. My way. Start with the answer you want, then work backwards. That's how the best mathematicians do it.` },
 ]);
