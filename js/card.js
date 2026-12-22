@@ -56,8 +56,8 @@
     // mascot
     var textW = W - 80;
     if (mascot.complete && mascot.naturalWidth) {
-      ctx.drawImage(mascot, W - 195, H - 300, 160, 219);
-      textW = W - 80 - 190;
+      ctx.drawImage(mascot, W - 235, H - 48 - 215, 200, 215);
+      textW = W - 80 - 215;
     }
 
     // question

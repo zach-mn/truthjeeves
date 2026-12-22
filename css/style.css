@@ -62,7 +62,7 @@ a:visited { color: var(--visited); }
 .home-hero { display: flex; gap: 22px; align-items: flex-start; }
 .home-main { flex: 1; min-width: 0; padding-top: 18px; }
 .mascot { display: block; flex: none; }
-.mascot-big { width: 190px; height: auto; }
+.mascot-big { width: 290px; height: auto; }
 
 .ask-form label { display: block; margin-bottom: 6px; font-size: 13px; }
 .ask-row, .ask-inline { display: flex; gap: 6px; }
@@ -138,7 +138,7 @@ a:visited { color: var(--visited); }
 }
 .answer-head { display: flex; gap: 12px; align-items: center; border-bottom: 1px dotted var(--maroon); padding-bottom: 8px; }
 .answer-head h2 { margin: 0; font: bold 22px var(--serif); color: var(--maroon); }
-.mascot-small { width: 70px; height: auto; }
+.mascot-small { width: 84px; height: auto; }
 .rating { margin: 2px 0 0; color: #a87c00; font-weight: bold; font-size: 12px; }
 .answer-text p { font: 17px/1.5 var(--serif); margin: 12px 0; }
 .share-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
@@ -246,13 +246,14 @@ a:visited { color: var(--visited); }
 
 /* ---------- small screens ---------- */
 @media (max-width: 720px) {
+  .mascot-big { width: 200px; }
   .results-cols { flex-direction: column; }
   .sponsors { width: 100%; }
 }
 @media (max-width: 560px) {
   .home-hero { flex-direction: column; align-items: center; text-align: center; gap: 6px; }
   .home-main { padding-top: 0; width: 100%; }
-  .mascot-big { width: 120px; }
+  .mascot-big { width: 170px; }
   .logo { font-size: 46px; }
   .ask-form label, .examples { text-align: left; }
   .results-bar { flex-direction: column; align-items: stretch; gap: 8px; }

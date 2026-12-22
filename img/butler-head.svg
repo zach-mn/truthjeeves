@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="44 2 156 156" width="156" height="156">
+  <title>TruthJeeves</title>
+<path d="M66 92 Q52 84 54 100 Q56 116 70 112 Z" fill="#e38645" stroke="#2a1210" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M174 92 Q188 84 186 100 Q184 116 170 112 Z" fill="#e38645" stroke="#2a1210" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M68 70 Q68 38 120 38 Q172 38 172 70 L174 104 Q182 126 164 140 Q146 154 120 154 Q94 154 76 140 Q58 126 66 104 Z" fill="#f6a765" stroke="#2a1210" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172 72 L174 104 Q182 126 164 140 Q146 154 120 154 Q112 154 104 152 Q148 150 156 124 Q162 100 158 66 Z" fill="#e38645"/>
+<path d="M172 70 L174 104 Q182 126 164 140 Q146 154 120 154 Q94 154 76 140" fill="none" stroke="#2a1210" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+<ellipse cx="97" cy="91" rx="15" ry="9" fill="#fbd3a4"/><ellipse cx="143" cy="91" rx="15" ry="9" fill="#fbd3a4"/>
+<path d="M85 92 Q97 82 109 92 Q97 97 85 92 Z" fill="#fff" stroke="#2a1210" stroke-width="2"/>
+<path d="M131 92 Q143 82 155 92 Q143 97 131 92 Z" fill="#fff" stroke="#2a1210" stroke-width="2"/>
+<circle cx="100" cy="90.500" r="3.600" fill="#2a1210"/><circle cx="146" cy="90.500" r="3.600" fill="#2a1210"/>
+<path d="M82 88 Q97 78 111 90 M129 90 Q143 78 158 88" fill="none" stroke="#2a1210" stroke-linecap="round" stroke-linejoin="round" stroke-width="3"/>
+<path d="M80 78 Q94 68 112 80 L110 84 Q95 75 82 83 Z" fill="#eeb52f" stroke="#2a1210" stroke-width="1.800"/>
+<path d="M128 74 Q146 60 161 70 L159 76 Q146 68 131 79 Z" fill="#eeb52f" stroke="#2a1210" stroke-width="1.800"/>
+<path d="M117 90 Q110 106 108 110 Q108 118 118 117 Q128 119 132 112 Q132 107 126 104" fill="none" stroke="#2a1210" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.600"/>
+<path d="M106 131 Q113 124 120 128 Q127 124 134 131 Q128 141 120 140 Q112 141 106 131 Z" fill="#c85a4c" stroke="#2a1210" stroke-width="2.200"/>
+<path d="M107 131 Q120 135 133 131" fill="none" stroke="#2a1210" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M90 118 Q84 128 91 137 M150 118 Q156 128 149 137 M108 147 Q120 151 132 147" fill="none" stroke="#2a1210" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+<path d="M60 84 Q50 34 96 20 Q150 2 184 30 Q206 48 190 66 Q184 74 176 72 L175 84 Q168 74 168 62 Q140 74 112 62 Q92 54 78 66 Q70 74 68 88 Z" fill="#ffdc62" stroke="#2a1210" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M190 66 Q184 74 176 72 Q168 70 168 62 Q140 74 112 62 Q92 54 78 66 Q92 42 122 50 Q160 60 194 50 Q194 60 190 66 Z" fill="#eeb52f"/>
+<path d="M60 84 Q50 34 96 20 Q150 2 184 30 Q206 48 190 66 Q184 74 176 72 L175 84 Q168 74 168 62 Q140 74 112 62 Q92 54 78 66 Q70 74 68 88 Z" fill="none" stroke="#2a1210" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+<path d="M72 60 Q86 34 126 32 Q160 32 184 46 M80 48 Q104 22 146 24" fill="none" stroke="#2a1210" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/>
+</svg>

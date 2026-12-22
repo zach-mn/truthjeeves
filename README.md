@@ -17,10 +17,18 @@ A parody 1998-style question-answering site. Plain HTML/CSS/JS, no build step, h
 | `js/hall-of-fame.js` | your hand-picked favorite questions |
 | `js/config.js` | logging URL |
 | `js/app.js` | page behavior; `card.js` share images; `sound.js` modem noise; `log.js` logging; `common.js` header/footer |
-| `img/butler.svg` | **placeholder** mascot |
+| `img/butler.svg` | mascot: homepage and share card |
+| `img/butler-head.svg` | just his head: answer page and browser tab icon |
+| `img/old/butler-original.svg` | the first mascot, kept in case you want it back (see below) |
 | `apps-script/` | Google Sheet logger + setup steps |
 
 **Heads up:** answers are generated from the question text. If you edit `scripts.js`, `phrases.js` or `answers/`, links people already shared will show the *new* answer for the same question.
+
+## Going back to the old mascot
+
+The original is `img/old/butler-original.svg`. The page and share card sizes changed along with the art, so the
+cleanest way back is to undo the whole commit named "Redraw the butler mascot": `git log --oneline -- img/butler.svg`
+shows its id, then run `git revert <id>`.
 
 ## Preview locally
 
