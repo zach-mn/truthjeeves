@@ -9,7 +9,7 @@ Am I real? I'm more real than the fake news. I'm a parody, which is a very beaut
 
 Ask me anything. You'll be amazed. Many people are.` },
 
-{ id: "genius", q: "Are you a genius?", alt: ["how smart are you", "what is your iq", "are you smart", "are you stupid", "what's your iq"], tags: "genius smart iq intelligent dumb",
+{ id: "genius", q: "Are you a genius?", min: 0.85, alt: ["how smart are you", "what is your iq", "are you smart", "are you stupid", "what's your iq"], tags: "genius smart iq intelligent dumb",
 a: `I'm a very stable genius. I said that. I'm the one who said it. And it's true.
 
 My IQ is one of the highest. I don't like to brag — I do, but I don't like to — but it's very high. Some people have challenged me. I said, "Let's compare IQ tests." They never want to. Very scared.
@@ -90,7 +90,7 @@ Is golf a real sport? It's the greatest sport. You walk — well, you ride the c
 
 So yes, very good at golf. The best. Ask the caddies. Actually, don't.` },
 
-{ id: "dog-yourself", q: "Do you have a dog?", alt: ["do you have pets", "do you like dogs", "why don't you have a dog", "do you like cats"], tags: "dog pet cat animal",
+{ id: "dog-yourself", q: "Do you have a dog?", min: 0.8, alt: ["do you have pets", "do you like dogs", "why don't you have a dog", "do you like cats"], tags: "dog pet cat animal",
 a: `I don't have a dog. I've been asked. Many times. Every president had a dog. Not me.
 
 Here's why. Can you imagine me walking a dog on the White House lawn? Picking up after it? With the cameras? It feels phony. Very phony. I'm not a phony guy. I'm very real.
@@ -270,7 +270,7 @@ I could be a great cook if I wanted to. I have a natural instinct for it. My unc
 
 The one thing I make is a steak. Well done. Very well done. With ketchup. Chefs cry when they see it. It's beautiful. They're crying because it's beautiful.` },
 
-{ id: "cats-yourself", q: "Are cats better than dogs?", alt: ["are you a cat person", "should i get a cat", "dogs or cats", "what is the best cat breed", "should i adopt a cat"], tags: "cat cats kitten kitty pet",
+{ id: "cats-yourself", q: "Are cats better than dogs?", min: 0.85, alt: ["are you a cat person", "should i get a cat", "dogs or cats", "what is the best cat breed", "should i adopt a cat"], tags: "cat cats kitten kitty pet",
 a: `Cats. I don't have a cat. Never had a cat. I don't have a dog either. People say, "Sir, get a dog." I'd look phony walking a dog on the White House lawn. Phony! A cat — that'd be even worse. You can't walk a cat.
 
 Cats are very independent. They don't listen to you. They don't care what you think. Very disloyal, some of them. I like loyalty. Total loyalty. A cat will never give you total loyalty.

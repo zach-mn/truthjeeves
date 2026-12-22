@@ -72,7 +72,7 @@ I had a university once. Trump University. Beautiful school. Tremendous. Some st
 
 So should you go? If it's a good school, and it's cheap, and they don't make you read too much. Reading is overrated. I read the headlines. That's plenty.` },
 
-{ id: "find-love", q: "How do I get a girlfriend?", alt: ["how do i get a boyfriend", "how do i find love", "how do i find a partner", "how do i get a date", "why am i single"], tags: "relationship romance dating love single",
+{ id: "find-love", q: "How do I get a girlfriend?", min: 0.9, alt: ["how do i get a boyfriend", "how do i find love", "how do i find a partner", "how do i get a date", "why am i single", "how do i find a wife", "how do i find a husband"], tags: "relationship romance dating love single",
 a: `Love. Very important. I've been married three times, so some would say I'm an expert. I would say that too. I'd say it first.
 
 Here's my advice. Confidence. You walk into a room like you own the building. Ideally you do own the building. That helps a lot. Put your name on the front of it — big letters — and people notice.
@@ -92,7 +92,7 @@ Do it if you love the person. Do it if they make you look good. Do it if they co
 
 Then you'll see what happens. Maybe it lasts. Maybe it's a deal. Either way, you win.` },
 
-{ id: "breakup", q: "How do I get over a breakup?", alt: ["how do i move on from my ex", "i just got dumped", "my girlfriend broke up with me", "my boyfriend broke up with me"], tags: "heartbreak dumped sad divorce",
+{ id: "breakup", q: "How do I get over a breakup?", alt: ["how do i move on from my ex", "i just got dumped", "my girlfriend broke up with me", "my boyfriend broke up with me", "my wife wants a divorce", "my husband wants a divorce", "i am getting divorced"], tags: "heartbreak dumped sad divorce",
 a: `First thing — you didn't get dumped. Never say that. You say you fired them. "It didn't work out. I let them go. Very sad. Wish them well." That's your statement. Release it immediately.
 
 Second, you go on a beautiful vacation. Mar-a-Lago is very nice this time of year. You might not get in, but it's very nice.

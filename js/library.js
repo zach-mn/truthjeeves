@@ -7,6 +7,7 @@
  *     q: "Should I text my ex?",           // the main question (shown in lists)
  *     alt: ["should i call my ex"],         // optional other phrasings
  *     tags: "message ex-girlfriend former", // optional extra words that should match
+ *     min: 0.85,                            // optional: only match when very close (0 to 1)
  *     a: `Paragraph one.\n\nParagraph two.` }
  *
  * Matching: words in the asker's question are compared with each entry's
@@ -34,7 +35,7 @@
   var SYN = {
     gf: "girlfriend", bf: "boyfriend", bday: "birthday", tv: "television", pls: "please", u: "you", ur: "your",
     wealthy: "rich", millionaire: "rich", billionaire: "rich", money: "rich", cash: "rich",
-    girlfriend: "partner", boyfriend: "partner", wife: "partner", husband: "partner", spouse: "partner", date: "partner", dating: "partner",
+    girlfriend: "partner", boyfriend: "partner", wife: "spouse", husband: "spouse", spouse: "spouse", date: "partner", dating: "partner",
     puppy: "dog", doggy: "dog", kitty: "cat", kitten: "cat",
     usa: "america", us: "america", america: "america", american: "america", united: "america",
     potus: "president", biden: "biden", joe: "biden", kamala: "kamala", harris: "kamala",
@@ -123,6 +124,7 @@
           // One shared word is only enough if it's most of that phrasing ("what is covfefe").
           var minCov = content.length === 1 ? 0.6 : 0.4;
           score = covQ < minCov ? 0 : covUser * W.user + covQ * (1 - W.user);
+          if (d.e.min && score < d.e.min) score = 0;
         }
       }
       if (!best || score > best.score) best = { entry: d.e, score: score };

@@ -1,6 +1,11 @@
 /*
  * TruthJeeves phrase bank.
  *
+ * Used by the site: topics, nicknamePrefixes, didYouMean, ratings, knowTemplates,
+ * peopleAlsoAsked, sponsors, keyhole. Full generated answers now come from
+ * scripts.js, so openers, echoes, claims, tangents, sirStories, attacks, pivots,
+ * closers and byType are no longer read (kept as a stash of lines to reuse).
+ *
  * Placeholders filled in by engine.js:
  *   {K}  keyword the question is about, e.g. "pizza"      {Kc} same, Capitalized
  *   {N}  insult nickname built from the keyword, e.g. "Crooked Pizza"

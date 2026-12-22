@@ -106,6 +106,8 @@
     $("real-info").hidden = a.topic !== "elections";
 
     var dym = $("dym");
+    dym.parentNode.hidden = !a.didYouMean; // empty on serious answers
+    $("btn-card").parentNode.hidden = !a.didYouMean; // no share buttons on those either
     dym.textContent = a.didYouMean;
     dym.href = "?q=" + encodeURIComponent(a.didYouMean);
     dym.onclick = function (e) { e.preventDefault(); ask(a.didYouMean, "didyoumean"); };
