@@ -33,14 +33,14 @@ shows its id, then run `git revert <id>`.
 ## Preview locally
 
 ```
-cd C:\Users\Zach\truthjeeves
+cd path/to/truthjeeves
 python -m http.server 8765
 ```
 Then open http://localhost:8765
 
 ## Deploy (GitHub Pages + Spaceship DNS)
 
-1. Create a GitHub repo (for example `zach-mn/truthjeeves`) and push this folder to `main`.
+1. Create a GitHub repo (for example `your-username/truthjeeves`) and push this folder to `main`.
 2. In the repo: **Settings → Pages → Build and deployment → Deploy from a branch → `main` / root**.
 3. Custom domain: `truthjeeves.com` (the `CNAME` file already says this). Tick **Enforce HTTPS** once it becomes available (can take up to an hour).
 4. At **Spaceship → Domain → DNS records**, delete any default/parking records for `@` and `www`, then add:
@@ -51,6 +51,6 @@ Then open http://localhost:8765
 | A     | @    | 185.199.109.153 |
 | A     | @    | 185.199.110.153 |
 | A     | @    | 185.199.111.153 |
-| CNAME | www  | zach-mn.github.io |
+| CNAME | www  | your-username.github.io |
 
 5. Recommended: verify the domain at **GitHub → your profile Settings → Pages → Add a domain**. This stops anyone else from claiming it.
